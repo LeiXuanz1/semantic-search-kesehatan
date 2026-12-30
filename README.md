@@ -36,6 +36,8 @@ Versi Streamlit menampilkan halaman yang sama:
 streamlit run app.py
 ```
 
+Versi daring: https://loket-sehat.streamlit.app. GitHub Actions membukanya tiap 6 jam supaya tidak tidur (`.github/workflows/jaga_aplikasi.yml`).
+
 Untuk membuka notebook, pasang `requirements-notebook.txt`, lalu jalankan `notebook/tugas3.ipynb`.
 
 ## Mengulang dari awal

@@ -58,3 +58,10 @@ if clicked and clicked["nomor"] != st.session_state.get("nomor"):
 address = address_from_url()
 show_page = components.declare_component("loket_sehat", path=str(STATIC_DIR))
 show_page(html=get_page(address), alamat=address, nomor=st.session_state.get("nomor"), key="web")
+
+# jika model gagal diunduh, coba lagi di kunjungan berikutnya
+if web.get_engine()["model"] is None:
+    prepare.clear()
+    web.get_engine.cache_clear()
+    web.get_ranking.cache_clear()
+    web.get_results.cache_clear()

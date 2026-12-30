@@ -1,0 +1,39 @@
+name: Jaga aplikasi tetap aktif
+
+# Streamlit Community Cloud menidurkan aplikasi setelah 12 jam tanpa pengunjung.
+# Jadwalnya 6 jam karena GitHub Actions bisa terlambat.
+on:
+  schedule:
+    - cron: "43 */6 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/**"
+
+permissions:
+  contents: read
+
+jobs:
+  kunjungi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pasang browser
+        run: |
+          pip install playwright==1.65.3
+          python -m playwright install --with-deps chromium
+      - name: Buka aplikasi dan coba satu pencarian
+        env:
+          ALAMAT_APLIKASI: https://loket-sehat.streamlit.app
+        run: python .github/scripts/jaga_aplikasi.py
+      - name: Simpan tangkapan layar jika gagal
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gagal
+          path: gagal.png
+          if-no-files-found: ignore
