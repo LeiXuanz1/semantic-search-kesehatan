@@ -1,0 +1,35 @@
+{% import '_gambar.html' as gambar %}
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0E3A30">
+  <title>{% block judul %}Loket Sehat{% endblock %}</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Crect width='60' height='60' rx='12' fill='%230E3A30'/%3E%3Crect x='16' y='10' width='28' height='26' rx='5' fill='%23FF8A3D'/%3E%3Crect x='12' y='35' width='36' height='7' rx='3' fill='%23DDEFE4'/%3E%3Cpath d='M19 42v10M41 42v10' stroke='%23DDEFE4' stroke-width='4'/%3E%3C/svg%3E">
+  <link rel="preload" href="{{ url_for('static', filename='fonts/overpass.woff2') }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ url_for('static', filename='gaya.css') }}">
+</head>
+<body class="hal-{{ halaman }}">
+  <a class="lompat" href="#isi">Langsung ke isi</a>
+  {{ gambar.sprite() }}
+  <header class="papan-atas">
+    <div class="lebar">
+      <a class="nama-situs" href="{{ url_for('search_page') }}">Loket Sehat</a>
+      <nav aria-label="Halaman">
+        {% for kunci, tujuan, label in [('cari', 'search_page', 'Cari artikel'), ('cara', 'how_page', 'Cara kerja'), ('evaluasi', 'evaluation_page', 'Evaluasi')] %}
+        <a href="{{ url_for(tujuan) }}"{% if halaman == kunci %} aria-current="page"{% endif %}>{{ label }}</a>
+        {% endfor %}
+      </nav>
+    </div>
+  </header>
+  <main id="isi">{% block isi %}{% endblock %}</main>
+  <footer class="lantai-bawah">
+    <div class="lebar">
+      <p>Bukan pengganti pemeriksaan dokter. Keadaan darurat: 119.</p>
+      <p>Isi artikel dari Wikipedia, CC BY-SA.</p>
+    </div>
+  </footer>
+  {% block skrip %}{% endblock %}
+</body>
+</html>

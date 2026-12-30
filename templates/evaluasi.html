@@ -1,0 +1,67 @@
+{% extends 'dasar.html' %}
+{% block judul %}Evaluasi | Loket Sehat{% endblock %}
+{% set jenis = [('pendek-spesifik', 'Istilah pendek'), ('umum', 'Topik umum'), ('pertanyaan', 'Bahasa sehari-hari')] %}
+{% block isi %}
+<section class="dinding antrean" aria-labelledby="judul">
+  <div class="lebar">
+    <h1 id="judul">Hasil evaluasi</h1>
+    <p class="pembuka">Pilih nomor pertanyaan untuk melihat posisi artikel relevan di tiap metode. Artikel di luar 10 besar digambarkan berdiri.</p>
+    <div class="tiket-tiket" role="group" aria-label="Pilih pertanyaan">
+      {% for tipe, label in jenis %}<div><p>{{ label }}</p><div>{% for q in data.query if q.tipe == tipe %}<button type="button" class="tiket" data-q="{{ q.id }}" title="{{ q.query }}" aria-label="{{ q.id }}: {{ q.query }}" aria-pressed="false">{{ q.id }}</button>{% endfor %}</div></div>{% endfor %}
+    </div>
+  </div>
+</section>
+<section class="lantai" id="rincian"><div class="lebar rincian">
+  <aside class="karcis" aria-live="polite"><b id="q-id"></b><h2 id="q-teks"></h2><p id="q-butuh"></p>
+    <label for="pilih-artikel">Artikel relevan</label><select id="pilih-artikel"></select>
+    <ul class="kata" id="q-kata"></ul><p id="q-ringkas"></p><a class="tautan" id="q-url" target="_blank" rel="noopener">Baca di Wikipedia</a></aside>
+  <div class="deret-semua">
+    {% for kunci, ket in [('BM25', 'kecocokan kata'), ('Semantic', 'kemiripan vektor'), ('Hybrid', 'gabungan BM25 dan Semantic'), ('TF-IDF + cosine', 'metode Tugas 2')] %}
+    <div class="deret" data-deret="{{ kunci }}"><div class="deret-nama"><b>{{ 'TF-IDF' if 'TF' in kunci else kunci }}</b><span>{{ ket }}</span></div><div class="kursi-kursi"></div><p class="deret-posisi"></p></div>
+    {% endfor %}
+    <details class="lima"><summary>Lima hasil teratas tiap metode</summary><div id="lima"></div></details>
+  </div>
+</div></section>
+
+<section class="dinding" aria-labelledby="judul-sebab"><div class="lebar">
+  <h2 id="judul-sebab">Penyebab perbedaan hasil</h2>
+  <ol class="sebab">
+    {% for s in data.sebab %}<li>
+      <div class="sebab-query"><b>{{ s.id }}</b><h3>{{ s.query }}</h3><button type="button" class="keping-tombol" data-buka="{{ s.id }}" data-judul="{{ s.judul }}" aria-label="Lihat posisi {{ s.judul }} untuk {{ s.id }}">Lihat posisi</button></div>
+      <div><p class="sebab-artikel">Artikel: <strong>{{ s.judul }}</strong></p>
+        <dl class="sebab-urutan">{% for m in ['BM25', 'Semantic', 'Hybrid'] %}<div><dt>{{ m }}</dt><dd>{{ s.urutan[m] }}</dd></div>{% endfor %}</dl></div>
+      <p>{{ s.teks }}</p>
+    </li>{% endfor %}
+  </ol>
+</div></section>
+
+<section class="krem" aria-labelledby="judul-suhu"><div class="lebar">
+  <h2 id="judul-suhu">Perbandingan metode</h2>
+  <div class="saring">
+    <fieldset><legend>Ukuran</legend>{% for m, l in [('MAP', 'MAP'), ('MRR', 'MRR'), ('P@5', 'P@5'), ('R@5', 'R@5')] %}<label class="keping"><input type="radio" name="metrik" value="{{ m }}"{% if loop.first %} checked{% endif %}><span>{{ l }}</span></label>{% endfor %}</fieldset>
+    <fieldset><legend>Jenis pertanyaan</legend>{% for g, l in [('rata-rata 3 tipe', 'Rata-rata 3 jenis'), ('semua query', 'Semua query')] + jenis %}<label class="keping"><input type="radio" name="kelompok" value="{{ g }}"{% if loop.first %} checked{% endif %}><span>{{ l }}</span></label>{% endfor %}</fieldset>
+  </div>
+  <div class="periksa">
+    <div class="suhu" id="suhu"></div>
+    <div class="catatan-suhu" aria-live="polite"><p id="arti"></p><p id="simpulan"></p>
+      <label for="sorot">Sorot satu pertanyaan</label><select id="sorot"><option value="">Tidak ada</option>{% for q in data.query %}<option value="{{ q.id }}">{{ q.id }}: {{ q.query }}</option>{% endfor %}</select>
+      <p class="data-kecil" id="sorot-nilai">Satu titik adalah satu pertanyaan.</p></div>
+  </div>
+</div></section>
+
+<section class="dinding-tua" aria-labelledby="judul-tabel"><div class="lebar">
+  <div class="dua-kolom"><h2 id="judul-tabel">Nilai AP per pertanyaan</h2><p id="tabel-ket"></p></div>
+  <div class="gulir" tabindex="0" role="region" aria-label="Tabel AP per pertanyaan"><table class="tabel-ap"><thead><tr><th scope="col">Pertanyaan</th>{% for m in data.metode %}<th scope="col"><button type="button" class="urut" data-urut="{{ m }}">{{ 'TF-IDF' if 'TF' in m else m }}</button></th>{% endfor %}</tr></thead><tbody id="tabel-ap"></tbody></table></div>
+</div></section>
+
+<section class="dinding" aria-labelledby="judul-ragu"><div class="lebar ragu">
+  <h2 id="judul-ragu">Keterbatasan</h2>
+  <div class="tempelan">
+    <p class="besar">Pengujian hanya memakai {{ data.query|length }} pertanyaan. Pada semua query, MAP Hybrid 0,067 lebih tinggi dari BM25, tetapi selisihnya belum signifikan (uji permutasi, p = 0,12).</p>
+    <p>Label relevansi disusun dengan bantuan AI. Dari {{ data.jumlah_label }} label, {{ data.jumlah_ragu }} masih meragukan.</p>
+    <p>{{ data.terpotong }} artikel terpotong di tanda titik dua karena daftar sesudahnya tidak ikut terambil.</p>
+    <p>Koleksi diambil 11 Oktober 2026 dan tidak memuat semua topik. Artikel khusus insomnia, misalnya, tidak ada.</p>
+  </div>
+</div></section>
+{% endblock %}
+{% block skrip %}<script type="application/json" id="data">{{ data_json|safe }}</script><script src="{{ url_for('static', filename='kursi.js') }}"></script><script src="{{ url_for('static', filename='evaluasi.js') }}"></script>{% endblock %}

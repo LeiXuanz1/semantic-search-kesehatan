@@ -1,0 +1,39 @@
+{% extends 'dasar.html' %}
+{% block judul %}Cara kerja | Loket Sehat{% endblock %}
+{% macro contoh(id) %}<div class="pilih-contoh" role="group" aria-label="Pilih pertanyaan contoh" data-contoh="{{ id }}">{% for c in data.contoh %}<button type="button" class="keping-tombol" data-i="{{ loop.index0 }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ c.query }}</button>{% endfor %}</div>{% endmacro %}
+{% block isi %}
+<section class="dinding"><div class="lebar kepala-hal"><div class="hasil-petugas">{{ gambar.petugas() }}</div><div><h1>Cara kerja tiap metode</h1><p>Pilih contoh pertanyaan untuk melihat hitungannya.</p></div>
+{{ contoh('utama') }}</div><div class="meja" aria-hidden="true"></div></section>
+
+<section class="lantai"><div class="lebar langkah">
+  <div><h2>BM25</h2><p>Kata pertanyaan diubah ke bentuk dasar, lalu dicari di setiap artikel. Kata yang jarang muncul di koleksi bernilai lebih besar. Sinonim tidak dikenali.</p><p class="data-kecil">Parameter: k1 = {{ k1|koma(1) }} dan b = {{ b|koma(2) }}</p></div>
+  <div class="kertas"><h3>Kata pertanyaan di artikel <span data-isi="artikel"></span></h3><ul class="kata" id="kata"></ul><p id="kata-ringkas" aria-live="polite"></p></div>
+</div></section>
+
+<section class="krem"><div class="lebar langkah langkah-lebar">
+  <div><h2>Semantic Search</h2><p>{{ jumlah_artikel }} artikel dipotong menjadi {{ jumlah_potongan }} bagian. Model mengubah tiap bagian dan pertanyaan menjadi {{ dimensi }} angka, lalu kemiripannya dihitung dengan cosine. Model tidak memahami isi artikel seperti manusia, jadi hasilnya bisa keliru.</p><p class="data-kecil">Model: {{ nama_model }}. Skor artikel memakai bagian dengan cosine tertinggi.</p></div>
+  <div><h3 id="judul-sebaran">Sebaran skor cosine {{ jumlah_artikel }} artikel</h3><div class="sebaran" id="sebaran" role="img" aria-labelledby="judul-sebaran sebaran-ringkas"></div><p id="sebaran-ringkas" aria-live="polite"></p></div>
+</div></section>
+
+<section class="dinding model"><div class="lebar model-isi">
+  <div class="etiket"><p>Model embedding</p><h2>{{ nama_model.split('/')[1] }}</h2>
+    <dl><div><dt>Panjang vektor</dt><dd>{{ dimensi }}</dd></div><div><dt>Batas teks</dt><dd>512 token</dd></div><div><dt>Bahasa</dt><dd>100</dd></div><div><dt>Ukuran</dt><dd>471 MB</dd></div><div><dt>Lisensi</dt><dd>MIT</dd></div></dl>
+    <a class="tautan" href="https://huggingface.co/{{ nama_model }}" target="_blank" rel="noopener">Halaman model di Hugging Face</a></div>
+  <div class="model-teks"><h3>Alasan dipilih</h3>
+    <p>Model ini mendukung bahasa Indonesia dan membedakan teks pertanyaan dari teks artikel, sesuai kebutuhan pencarian. Ukurannya cukup kecil untuk dijalankan di laptop tanpa GPU.</p>
+    <h3>Batasannya</h3>
+    <p>Teks yang melebihi 512 token akan terpotong, jadi artikel dibagi per sekitar 200 kata. Pembuat model mencatat hasilnya bisa menurun pada bahasa yang data latihnya sedikit. Model lain belum dibandingkan di tugas ini.</p></div>
+</div></section>
+
+<section class="dinding-tua"><div class="lebar">
+  <div class="dua-kolom"><h2>Hybrid (RRF)</h2><p>Skala skor BM25 dan cosine berbeda, jadi Hybrid menjumlahkan peringkatnya. Nilai dari tiap metode adalah 1 / ({{ data.rrf_k }} + peringkat).</p></div>
+  <div class="gabung">
+    <form class="hitung" id="hitung" onsubmit="return false"><h3>Hitung skor RRF</h3>
+      <label for="r-bm25">Peringkat di BM25 <output id="o-bm25" for="r-bm25">13</output></label><input type="range" id="r-bm25" min="1" max="100" value="13">
+      <label for="r-sem">Peringkat di Semantic <output id="o-sem" for="r-sem">1</output></label><input type="range" id="r-sem" min="1" max="100" value="1">
+      <p class="rumus" id="rumus" aria-live="polite"></p></form>
+    <div><h3>Lima hasil teratas: <span data-isi="query"></span></h3><div class="gulir" tabindex="0" role="region" aria-label="Tabel lima hasil Hybrid"><table><thead><tr><th scope="col">Hybrid</th><th scope="col">Artikel</th><th scope="col">BM25</th><th scope="col">Semantic</th><th scope="col">Skor RRF</th></tr></thead><tbody id="tabel-rrf"></tbody></table></div><p class="data-kecil">Baris oranye: artikel relevan.</p></div>
+  </div>
+</div></section>
+{% endblock %}
+{% block skrip %}<script type="application/json" id="data">{{ data_json|safe }}</script><script src="{{ url_for('static', filename='cara.js') }}"></script>{% endblock %}

@@ -1,0 +1,398 @@
+query_id,query,kebutuhan_informasi,doc_id,title,url
+Q1,gejala demam berdarah,Gejala penyakit demam berdarah dengue,D3,Kencing nanah,https://id.wikipedia.org/wiki/Kencing_nanah
+Q1,gejala demam berdarah,Gejala penyakit demam berdarah dengue,D4,Sindrom pernapasan akut berat,https://id.wikipedia.org/wiki/Sindrom_pernapasan_akut_berat
+Q1,gejala demam berdarah,Gejala penyakit demam berdarah dengue,D9,Pilek,https://id.wikipedia.org/wiki/Pilek
+Q1,gejala demam berdarah,Gejala penyakit demam berdarah dengue,D18,Askariasis,https://id.wikipedia.org/wiki/Askariasis
+Q1,gejala demam berdarah,Gejala penyakit demam berdarah dengue,D24,Sindrom pernapasan Timur Tengah,https://id.wikipedia.org/wiki/Sindrom_pernapasan_Timur_Tengah
+Q1,gejala demam berdarah,Gejala penyakit demam berdarah dengue,D30,Penyakit yang dapat dicegah oleh vaksin,https://id.wikipedia.org/wiki/Penyakit_yang_dapat_dicegah_oleh_vaksin
+Q1,gejala demam berdarah,Gejala penyakit demam berdarah dengue,D33,Demam tifoid,https://id.wikipedia.org/wiki/Demam_tifoid
+Q1,gejala demam berdarah,Gejala penyakit demam berdarah dengue,D35,Herpes oral,https://id.wikipedia.org/wiki/Herpes_oral
+Q1,gejala demam berdarah,Gejala penyakit demam berdarah dengue,D36,Leptospirosis,https://id.wikipedia.org/wiki/Leptospirosis
+Q1,gejala demam berdarah,Gejala penyakit demam berdarah dengue,D41,Sifilis,https://id.wikipedia.org/wiki/Sifilis
+Q1,gejala demam berdarah,Gejala penyakit demam berdarah dengue,D44,Demam berdarah dengue,https://id.wikipedia.org/wiki/Demam_berdarah_dengue
+Q1,gejala demam berdarah,Gejala penyakit demam berdarah dengue,D144,Divertikulitis,https://id.wikipedia.org/wiki/Divertikulitis
+Q1,gejala demam berdarah,Gejala penyakit demam berdarah dengue,D146,Ruptur esofagus,https://id.wikipedia.org/wiki/Ruptur_esofagus
+Q1,gejala demam berdarah,Gejala penyakit demam berdarah dengue,D149,Hepatitis E,https://id.wikipedia.org/wiki/Hepatitis_E
+Q1,gejala demam berdarah,Gejala penyakit demam berdarah dengue,D152,Hepatitis,https://id.wikipedia.org/wiki/Hepatitis
+Q1,gejala demam berdarah,Gejala penyakit demam berdarah dengue,D155,Apendisitis,https://id.wikipedia.org/wiki/Apendisitis
+Q1,gejala demam berdarah,Gejala penyakit demam berdarah dengue,D160,Kolangitis akut,https://id.wikipedia.org/wiki/Kolangitis_akut
+Q1,gejala demam berdarah,Gejala penyakit demam berdarah dengue,D163,Fistula ani,https://id.wikipedia.org/wiki/Fistula_ani
+Q1,gejala demam berdarah,Gejala penyakit demam berdarah dengue,D169,Diare,https://id.wikipedia.org/wiki/Diare
+Q1,gejala demam berdarah,Gejala penyakit demam berdarah dengue,D177,Penyakit radang usus,https://id.wikipedia.org/wiki/Penyakit_radang_usus
+Q1,gejala demam berdarah,Gejala penyakit demam berdarah dengue,D192,Rabies,https://id.wikipedia.org/wiki/Rabies
+Q1,gejala demam berdarah,Gejala penyakit demam berdarah dengue,D198,Strok,https://id.wikipedia.org/wiki/Strok
+Q1,gejala demam berdarah,Gejala penyakit demam berdarah dengue,D222,Polio,https://id.wikipedia.org/wiki/Polio
+Q2,infeksi menular seksual,Penyakit yang terutama ditularkan melalui hubungan seksual atau perilaku penularannya,D3,Kencing nanah,https://id.wikipedia.org/wiki/Kencing_nanah
+Q2,infeksi menular seksual,Penyakit yang terutama ditularkan melalui hubungan seksual atau perilaku penularannya,D13,Herpes genital,https://id.wikipedia.org/wiki/Herpes_genital
+Q2,infeksi menular seksual,Penyakit yang terutama ditularkan melalui hubungan seksual atau perilaku penularannya,D14,Penularan penyakit,https://id.wikipedia.org/wiki/Penularan_penyakit
+Q2,infeksi menular seksual,Penyakit yang terutama ditularkan melalui hubungan seksual atau perilaku penularannya,D19,Infeksi klamidia,https://id.wikipedia.org/wiki/Infeksi_klamidia
+Q2,infeksi menular seksual,Penyakit yang terutama ditularkan melalui hubungan seksual atau perilaku penularannya,D23,Penyakit menular,https://id.wikipedia.org/wiki/Penyakit_menular
+Q2,infeksi menular seksual,Penyakit yang terutama ditularkan melalui hubungan seksual atau perilaku penularannya,D28,Perilaku seksual berisiko,https://id.wikipedia.org/wiki/Perilaku_seksual_berisiko
+Q2,infeksi menular seksual,Penyakit yang terutama ditularkan melalui hubungan seksual atau perilaku penularannya,D29,Trichomonas vaginalis,https://id.wikipedia.org/wiki/Trichomonas_vaginalis
+Q2,infeksi menular seksual,Penyakit yang terutama ditularkan melalui hubungan seksual atau perilaku penularannya,D32,AIDS,https://id.wikipedia.org/wiki/AIDS
+Q2,infeksi menular seksual,Penyakit yang terutama ditularkan melalui hubungan seksual atau perilaku penularannya,D41,Sifilis,https://id.wikipedia.org/wiki/Sifilis
+Q2,infeksi menular seksual,Penyakit yang terutama ditularkan melalui hubungan seksual atau perilaku penularannya,D42,Penyakit menular (spesialisasi medis),https://id.wikipedia.org/wiki/Penyakit_menular_(spesialisasi_medis)
+Q2,infeksi menular seksual,Penyakit yang terutama ditularkan melalui hubungan seksual atau perilaku penularannya,D68,Bugchasing,https://id.wikipedia.org/wiki/Bugchasing
+Q2,infeksi menular seksual,Penyakit yang terutama ditularkan melalui hubungan seksual atau perilaku penularannya,D69,Gangguan fetisistik,https://id.wikipedia.org/wiki/Gangguan_fetisistik
+Q2,infeksi menular seksual,Penyakit yang terutama ditularkan melalui hubungan seksual atau perilaku penularannya,D86,Urolagnia,https://id.wikipedia.org/wiki/Urolagnia
+Q2,infeksi menular seksual,Penyakit yang terutama ditularkan melalui hubungan seksual atau perilaku penularannya,D145,Kanker anus,https://id.wikipedia.org/wiki/Kanker_anus
+Q2,infeksi menular seksual,Penyakit yang terutama ditularkan melalui hubungan seksual atau perilaku penularannya,D152,Hepatitis,https://id.wikipedia.org/wiki/Hepatitis
+Q2,infeksi menular seksual,Penyakit yang terutama ditularkan melalui hubungan seksual atau perilaku penularannya,D158,Hepatitis C,https://id.wikipedia.org/wiki/Hepatitis_C
+Q3,pencegahan penularan penyakit menular,Upaya umum mencegah atau mengendalikan penularan penyakit menular (bukan pencegahan satu penyakit tertentu),D1,Isolasi (medis),https://id.wikipedia.org/wiki/Isolasi_(medis)
+Q3,pencegahan penularan penyakit menular,Upaya umum mencegah atau mengendalikan penularan penyakit menular (bukan pencegahan satu penyakit tertentu),D8,Hepatitis B,https://id.wikipedia.org/wiki/Hepatitis_B
+Q3,pencegahan penularan penyakit menular,Upaya umum mencegah atau mengendalikan penularan penyakit menular (bukan pencegahan satu penyakit tertentu),D9,Pilek,https://id.wikipedia.org/wiki/Pilek
+Q3,pencegahan penularan penyakit menular,Upaya umum mencegah atau mengendalikan penularan penyakit menular (bukan pencegahan satu penyakit tertentu),D10,Karantina,https://id.wikipedia.org/wiki/Karantina
+Q3,pencegahan penularan penyakit menular,Upaya umum mencegah atau mengendalikan penularan penyakit menular (bukan pencegahan satu penyakit tertentu),D12,Keracunan makanan,https://id.wikipedia.org/wiki/Keracunan_makanan
+Q3,pencegahan penularan penyakit menular,Upaya umum mencegah atau mengendalikan penularan penyakit menular (bukan pencegahan satu penyakit tertentu),D13,Herpes genital,https://id.wikipedia.org/wiki/Herpes_genital
+Q3,pencegahan penularan penyakit menular,Upaya umum mencegah atau mengendalikan penularan penyakit menular (bukan pencegahan satu penyakit tertentu),D14,Penularan penyakit,https://id.wikipedia.org/wiki/Penularan_penyakit
+Q3,pencegahan penularan penyakit menular,Upaya umum mencegah atau mengendalikan penularan penyakit menular (bukan pencegahan satu penyakit tertentu),D15,Batuk rejan,https://id.wikipedia.org/wiki/Batuk_rejan
+Q3,pencegahan penularan penyakit menular,Upaya umum mencegah atau mengendalikan penularan penyakit menular (bukan pencegahan satu penyakit tertentu),D19,Infeksi klamidia,https://id.wikipedia.org/wiki/Infeksi_klamidia
+Q3,pencegahan penularan penyakit menular,Upaya umum mencegah atau mengendalikan penularan penyakit menular (bukan pencegahan satu penyakit tertentu),D23,Penyakit menular,https://id.wikipedia.org/wiki/Penyakit_menular
+Q3,pencegahan penularan penyakit menular,Upaya umum mencegah atau mengendalikan penularan penyakit menular (bukan pencegahan satu penyakit tertentu),D25,Meratakan kurva,https://id.wikipedia.org/wiki/Meratakan_kurva
+Q3,pencegahan penularan penyakit menular,Upaya umum mencegah atau mengendalikan penularan penyakit menular (bukan pencegahan satu penyakit tertentu),D30,Penyakit yang dapat dicegah oleh vaksin,https://id.wikipedia.org/wiki/Penyakit_yang_dapat_dicegah_oleh_vaksin
+Q3,pencegahan penularan penyakit menular,Upaya umum mencegah atau mengendalikan penularan penyakit menular (bukan pencegahan satu penyakit tertentu),D32,AIDS,https://id.wikipedia.org/wiki/AIDS
+Q3,pencegahan penularan penyakit menular,Upaya umum mencegah atau mengendalikan penularan penyakit menular (bukan pencegahan satu penyakit tertentu),D38,EpiPulse,https://id.wikipedia.org/wiki/EpiPulse
+Q3,pencegahan penularan penyakit menular,Upaya umum mencegah atau mengendalikan penularan penyakit menular (bukan pencegahan satu penyakit tertentu),D41,Sifilis,https://id.wikipedia.org/wiki/Sifilis
+Q3,pencegahan penularan penyakit menular,Upaya umum mencegah atau mengendalikan penularan penyakit menular (bukan pencegahan satu penyakit tertentu),D42,Penyakit menular (spesialisasi medis),https://id.wikipedia.org/wiki/Penyakit_menular_(spesialisasi_medis)
+Q3,pencegahan penularan penyakit menular,Upaya umum mencegah atau mengendalikan penularan penyakit menular (bukan pencegahan satu penyakit tertentu),D44,Demam berdarah dengue,https://id.wikipedia.org/wiki/Demam_berdarah_dengue
+Q3,pencegahan penularan penyakit menular,Upaya umum mencegah atau mengendalikan penularan penyakit menular (bukan pencegahan satu penyakit tertentu),D68,Bugchasing,https://id.wikipedia.org/wiki/Bugchasing
+Q3,pencegahan penularan penyakit menular,Upaya umum mencegah atau mengendalikan penularan penyakit menular (bukan pencegahan satu penyakit tertentu),D137,Gondongan,https://id.wikipedia.org/wiki/Gondongan
+Q3,pencegahan penularan penyakit menular,Upaya umum mencegah atau mengendalikan penularan penyakit menular (bukan pencegahan satu penyakit tertentu),D145,Kanker anus,https://id.wikipedia.org/wiki/Kanker_anus
+Q3,pencegahan penularan penyakit menular,Upaya umum mencegah atau mengendalikan penularan penyakit menular (bukan pencegahan satu penyakit tertentu),D152,Hepatitis,https://id.wikipedia.org/wiki/Hepatitis
+Q3,pencegahan penularan penyakit menular,Upaya umum mencegah atau mengendalikan penularan penyakit menular (bukan pencegahan satu penyakit tertentu),D158,Hepatitis C,https://id.wikipedia.org/wiki/Hepatitis_C
+Q4,gangguan kecemasan,"Jenis, gejala, atau terapi gangguan kecemasan",D46,Perubahan suasana hati,https://id.wikipedia.org/wiki/Perubahan_suasana_hati
+Q4,gangguan kecemasan,"Jenis, gejala, atau terapi gangguan kecemasan",D49,Stupor,https://id.wikipedia.org/wiki/Stupor
+Q4,gangguan kecemasan,"Jenis, gejala, atau terapi gangguan kecemasan",D50,Gangguan disosiatif,https://id.wikipedia.org/wiki/Gangguan_disosiatif
+Q4,gangguan kecemasan,"Jenis, gejala, atau terapi gangguan kecemasan",D53,Neurosis,https://id.wikipedia.org/wiki/Neurosis
+Q4,gangguan kecemasan,"Jenis, gejala, atau terapi gangguan kecemasan",D57,Iritabilitas,https://id.wikipedia.org/wiki/Iritabilitas
+Q4,gangguan kecemasan,"Jenis, gejala, atau terapi gangguan kecemasan",D59,Distorsi kognitif,https://id.wikipedia.org/wiki/Distorsi_kognitif
+Q4,gangguan kecemasan,"Jenis, gejala, atau terapi gangguan kecemasan",D60,Klasifikasi gangguan jiwa,https://id.wikipedia.org/wiki/Klasifikasi_gangguan_jiwa
+Q4,gangguan kecemasan,"Jenis, gejala, atau terapi gangguan kecemasan",D65,Terapi pemaparan,https://id.wikipedia.org/wiki/Terapi_pemaparan
+Q4,gangguan kecemasan,"Jenis, gejala, atau terapi gangguan kecemasan",D69,Gangguan fetisistik,https://id.wikipedia.org/wiki/Gangguan_fetisistik
+Q4,gangguan kecemasan,"Jenis, gejala, atau terapi gangguan kecemasan",D72,Gangguan stres pascatrauma,https://id.wikipedia.org/wiki/Gangguan_stres_pascatrauma
+Q4,gangguan kecemasan,"Jenis, gejala, atau terapi gangguan kecemasan",D78,Gangguan kecemasan terhadap penyakit,https://id.wikipedia.org/wiki/Gangguan_kecemasan_terhadap_penyakit
+Q4,gangguan kecemasan,"Jenis, gejala, atau terapi gangguan kecemasan",D79,Disregulasi emosi,https://id.wikipedia.org/wiki/Disregulasi_emosi
+Q4,gangguan kecemasan,"Jenis, gejala, atau terapi gangguan kecemasan",D84,Gangguan kecemasan menyeluruh,https://id.wikipedia.org/wiki/Gangguan_kecemasan_menyeluruh
+Q4,gangguan kecemasan,"Jenis, gejala, atau terapi gangguan kecemasan",D186,Epilepsi,https://id.wikipedia.org/wiki/Epilepsi
+Q4,gangguan kecemasan,"Jenis, gejala, atau terapi gangguan kecemasan",D188,Chronic Solvent-Induced Encephalopathy,https://id.wikipedia.org/wiki/Chronic_Solvent-Induced_Encephalopathy
+Q4,gangguan kecemasan,"Jenis, gejala, atau terapi gangguan kecemasan",D209,Penyakit Ménière,https://id.wikipedia.org/wiki/Penyakit_M%C3%A9ni%C3%A8re
+Q5,parafilia,Konsep parafilia atau salah satu bentuk parafilia,D29,Trichomonas vaginalis,https://id.wikipedia.org/wiki/Trichomonas_vaginalis
+Q5,parafilia,Konsep parafilia atau salah satu bentuk parafilia,D41,Sifilis,https://id.wikipedia.org/wiki/Sifilis
+Q5,parafilia,Konsep parafilia atau salah satu bentuk parafilia,D52,Formikofilia,https://id.wikipedia.org/wiki/Formikofilia
+Q5,parafilia,Konsep parafilia atau salah satu bentuk parafilia,D56,Daftar parafilia,https://id.wikipedia.org/wiki/Daftar_parafilia
+Q5,parafilia,Konsep parafilia atau salah satu bentuk parafilia,D61,Main makanan,https://id.wikipedia.org/wiki/Main_makanan
+Q5,parafilia,Konsep parafilia atau salah satu bentuk parafilia,D62,Parafilia,https://id.wikipedia.org/wiki/Parafilia
+Q5,parafilia,Konsep parafilia atau salah satu bentuk parafilia,D69,Gangguan fetisistik,https://id.wikipedia.org/wiki/Gangguan_fetisistik
+Q5,parafilia,Konsep parafilia atau salah satu bentuk parafilia,D70,Parafrenia,https://id.wikipedia.org/wiki/Parafrenia
+Q5,parafilia,Konsep parafilia atau salah satu bentuk parafilia,D73,Salirofilia,https://id.wikipedia.org/wiki/Salirofilia
+Q5,parafilia,Konsep parafilia atau salah satu bentuk parafilia,D74,Koprofilia,https://id.wikipedia.org/wiki/Koprofilia
+Q5,parafilia,Konsep parafilia atau salah satu bentuk parafilia,D75,Fetisisme kaki,https://id.wikipedia.org/wiki/Fetisisme_kaki
+Q5,parafilia,Konsep parafilia atau salah satu bentuk parafilia,D86,Urolagnia,https://id.wikipedia.org/wiki/Urolagnia
+Q5,parafilia,Konsep parafilia atau salah satu bentuk parafilia,D90,Frotteurisme,https://id.wikipedia.org/wiki/Frotteurisme
+Q6,kekurangan gizi pada anak,Masalah kekurangan gizi (malnutrisi) yang dialami anak,D15,Batuk rejan,https://id.wikipedia.org/wiki/Batuk_rejan
+Q6,kekurangan gizi pada anak,Masalah kekurangan gizi (malnutrisi) yang dialami anak,D93,Defisiensi mikronutrien,https://id.wikipedia.org/wiki/Defisiensi_mikronutrien
+Q6,kekurangan gizi pada anak,Masalah kekurangan gizi (malnutrisi) yang dialami anak,D100,Marasmus,https://id.wikipedia.org/wiki/Marasmus
+Q6,kekurangan gizi pada anak,Masalah kekurangan gizi (malnutrisi) yang dialami anak,D102,Gizi dan kehamilan,https://id.wikipedia.org/wiki/Gizi_dan_kehamilan
+Q6,kekurangan gizi pada anak,Masalah kekurangan gizi (malnutrisi) yang dialami anak,D110,Diversifikasi pangan,https://id.wikipedia.org/wiki/Diversifikasi_pangan
+Q6,kekurangan gizi pada anak,Masalah kekurangan gizi (malnutrisi) yang dialami anak,D115,Gizi manusia,https://id.wikipedia.org/wiki/Gizi_manusia
+Q6,kekurangan gizi pada anak,Masalah kekurangan gizi (malnutrisi) yang dialami anak,D117,Asupan Referensi Diet,https://id.wikipedia.org/wiki/Asupan_Referensi_Diet
+Q6,kekurangan gizi pada anak,Masalah kekurangan gizi (malnutrisi) yang dialami anak,D118,Label nilai gizi,https://id.wikipedia.org/wiki/Label_nilai_gizi
+Q6,kekurangan gizi pada anak,Masalah kekurangan gizi (malnutrisi) yang dialami anak,D120,Busung lapar,https://id.wikipedia.org/wiki/Busung_lapar
+Q6,kekurangan gizi pada anak,Masalah kekurangan gizi (malnutrisi) yang dialami anak,D123,Obesitas anak,https://id.wikipedia.org/wiki/Obesitas_anak
+Q6,kekurangan gizi pada anak,Masalah kekurangan gizi (malnutrisi) yang dialami anak,D131,Epidemiologi gizi,https://id.wikipedia.org/wiki/Epidemiologi_gizi
+Q6,kekurangan gizi pada anak,Masalah kekurangan gizi (malnutrisi) yang dialami anak,D170,Malabsorpsi,https://id.wikipedia.org/wiki/Malabsorpsi
+Q6,kekurangan gizi pada anak,Masalah kekurangan gizi (malnutrisi) yang dialami anak,D178,Perlemakan hati,https://id.wikipedia.org/wiki/Perlemakan_hati
+Q6,kekurangan gizi pada anak,Masalah kekurangan gizi (malnutrisi) yang dialami anak,D186,Epilepsi,https://id.wikipedia.org/wiki/Epilepsi
+Q6,kekurangan gizi pada anak,Masalah kekurangan gizi (malnutrisi) yang dialami anak,D219,Nistagmus,https://id.wikipedia.org/wiki/Nistagmus
+Q7,indeks glikemik,Konsep indeks glikemik dan ukuran turunannya,D8,Hepatitis B,https://id.wikipedia.org/wiki/Hepatitis_B
+Q7,indeks glikemik,Konsep indeks glikemik dan ukuran turunannya,D44,Demam berdarah dengue,https://id.wikipedia.org/wiki/Demam_berdarah_dengue
+Q7,indeks glikemik,Konsep indeks glikemik dan ukuran turunannya,D96,Serat pangan,https://id.wikipedia.org/wiki/Serat_pangan
+Q7,indeks glikemik,Konsep indeks glikemik dan ukuran turunannya,D102,Gizi dan kehamilan,https://id.wikipedia.org/wiki/Gizi_dan_kehamilan
+Q7,indeks glikemik,Konsep indeks glikemik dan ukuran turunannya,D104,Saccharomyces boulardii,https://id.wikipedia.org/wiki/Saccharomyces_boulardii
+Q7,indeks glikemik,Konsep indeks glikemik dan ukuran turunannya,D106,Obesitas di Indonesia,https://id.wikipedia.org/wiki/Obesitas_di_Indonesia
+Q7,indeks glikemik,Konsep indeks glikemik dan ukuran turunannya,D108,Muatan glikemik,https://id.wikipedia.org/wiki/Muatan_glikemik
+Q7,indeks glikemik,Konsep indeks glikemik dan ukuran turunannya,D115,Gizi manusia,https://id.wikipedia.org/wiki/Gizi_manusia
+Q7,indeks glikemik,Konsep indeks glikemik dan ukuran turunannya,D117,Asupan Referensi Diet,https://id.wikipedia.org/wiki/Asupan_Referensi_Diet
+Q7,indeks glikemik,Konsep indeks glikemik dan ukuran turunannya,D118,Label nilai gizi,https://id.wikipedia.org/wiki/Label_nilai_gizi
+Q7,indeks glikemik,Konsep indeks glikemik dan ukuran turunannya,D122,Indeks glikemik,https://id.wikipedia.org/wiki/Indeks_glikemik
+Q7,indeks glikemik,Konsep indeks glikemik dan ukuran turunannya,D123,Obesitas anak,https://id.wikipedia.org/wiki/Obesitas_anak
+Q7,indeks glikemik,Konsep indeks glikemik dan ukuran turunannya,D128,Asupan harian berterima,https://id.wikipedia.org/wiki/Asupan_harian_berterima
+Q7,indeks glikemik,Konsep indeks glikemik dan ukuran turunannya,D134,Karbohidrat,https://id.wikipedia.org/wiki/Karbohidrat
+Q8,penyakit hati,Penyakit pada organ hati (liver),D8,Hepatitis B,https://id.wikipedia.org/wiki/Hepatitis_B
+Q8,penyakit hati,Penyakit pada organ hati (liver),D11,Cacing parasit,https://id.wikipedia.org/wiki/Cacing_parasit
+Q8,penyakit hati,Penyakit pada organ hati (liver),D36,Leptospirosis,https://id.wikipedia.org/wiki/Leptospirosis
+Q8,penyakit hati,Penyakit pada organ hati (liver),D46,Perubahan suasana hati,https://id.wikipedia.org/wiki/Perubahan_suasana_hati
+Q8,penyakit hati,Penyakit pada organ hati (liver),D48,Gangguan afektif musiman,https://id.wikipedia.org/wiki/Gangguan_afektif_musiman
+Q8,penyakit hati,Penyakit pada organ hati (liver),D57,Iritabilitas,https://id.wikipedia.org/wiki/Iritabilitas
+Q8,penyakit hati,Penyakit pada organ hati (liver),D136,Hernia diapharagmatika,https://id.wikipedia.org/wiki/Hernia_diapharagmatika
+Q8,penyakit hati,Penyakit pada organ hati (liver),D138,Nyeri ulu hati,https://id.wikipedia.org/wiki/Nyeri_ulu_hati
+Q8,penyakit hati,Penyakit pada organ hati (liver),D142,Sakit gigi,https://id.wikipedia.org/wiki/Sakit_gigi
+Q8,penyakit hati,Penyakit pada organ hati (liver),D147,Sirosis,https://id.wikipedia.org/wiki/Sirosis
+Q8,penyakit hati,Penyakit pada organ hati (liver),D149,Hepatitis E,https://id.wikipedia.org/wiki/Hepatitis_E
+Q8,penyakit hati,Penyakit pada organ hati (liver),D152,Hepatitis,https://id.wikipedia.org/wiki/Hepatitis
+Q8,penyakit hati,Penyakit pada organ hati (liver),D158,Hepatitis C,https://id.wikipedia.org/wiki/Hepatitis_C
+Q8,penyakit hati,Penyakit pada organ hati (liver),D160,Kolangitis akut,https://id.wikipedia.org/wiki/Kolangitis_akut
+Q8,penyakit hati,Penyakit pada organ hati (liver),D178,Perlemakan hati,https://id.wikipedia.org/wiki/Perlemakan_hati
+Q8,penyakit hati,Penyakit pada organ hati (liver),D205,Hidrosefalus,https://id.wikipedia.org/wiki/Hidrosefalus
+Q9,hernia,Hernia atau salah satu jenis hernia,D13,Herpes genital,https://id.wikipedia.org/wiki/Herpes_genital
+Q9,hernia,Hernia atau salah satu jenis hernia,D76,Skizofrenia,https://id.wikipedia.org/wiki/Skizofrenia
+Q9,hernia,Hernia atau salah satu jenis hernia,D82,Kretinisme,https://id.wikipedia.org/wiki/Kretinisme
+Q9,hernia,Hernia atau salah satu jenis hernia,D136,Hernia diapharagmatika,https://id.wikipedia.org/wiki/Hernia_diapharagmatika
+Q9,hernia,Hernia atau salah satu jenis hernia,D161,Bodong,https://id.wikipedia.org/wiki/Bodong
+Q9,hernia,Hernia atau salah satu jenis hernia,D162,Hernia,https://id.wikipedia.org/wiki/Hernia
+Q9,hernia,Hernia atau salah satu jenis hernia,D163,Fistula ani,https://id.wikipedia.org/wiki/Fistula_ani
+Q9,hernia,Hernia atau salah satu jenis hernia,D172,Hernia inguinalis,https://id.wikipedia.org/wiki/Hernia_inguinalis
+Q9,hernia,Hernia atau salah satu jenis hernia,D173,Hernia femoralis,https://id.wikipedia.org/wiki/Hernia_femoralis
+Q9,hernia,Hernia atau salah satu jenis hernia,D174,Hernia ventralis,https://id.wikipedia.org/wiki/Hernia_ventralis
+Q9,hernia,Hernia atau salah satu jenis hernia,D201,Neuralgia pascaherpes,https://id.wikipedia.org/wiki/Neuralgia_pascaherpes
+Q10,obat untuk penyakit Parkinson,Obat yang dipakai untuk mengobati penyakit Parkinson atau parkinsonisme,D76,Skizofrenia,https://id.wikipedia.org/wiki/Skizofrenia
+Q10,obat untuk penyakit Parkinson,Obat yang dipakai untuk mengobati penyakit Parkinson atau parkinsonisme,D101,Lemak tak jenuh,https://id.wikipedia.org/wiki/Lemak_tak_jenuh
+Q10,obat untuk penyakit Parkinson,Obat yang dipakai untuk mengobati penyakit Parkinson atau parkinsonisme,D148,Sindrom iritasi usus,https://id.wikipedia.org/wiki/Sindrom_iritasi_usus
+Q10,obat untuk penyakit Parkinson,Obat yang dipakai untuk mengobati penyakit Parkinson atau parkinsonisme,D177,Penyakit radang usus,https://id.wikipedia.org/wiki/Penyakit_radang_usus
+Q10,obat untuk penyakit Parkinson,Obat yang dipakai untuk mengobati penyakit Parkinson atau parkinsonisme,D182,Prosiklidina,https://id.wikipedia.org/wiki/Prosiklidina
+Q10,obat untuk penyakit Parkinson,Obat yang dipakai untuk mengobati penyakit Parkinson atau parkinsonisme,D184,Epilepsi pascatrauma,https://id.wikipedia.org/wiki/Epilepsi_pascatrauma
+Q10,obat untuk penyakit Parkinson,Obat yang dipakai untuk mengobati penyakit Parkinson atau parkinsonisme,D186,Epilepsi,https://id.wikipedia.org/wiki/Epilepsi
+Q10,obat untuk penyakit Parkinson,Obat yang dipakai untuk mengobati penyakit Parkinson atau parkinsonisme,D189,Akatisia,https://id.wikipedia.org/wiki/Akatisia
+Q10,obat untuk penyakit Parkinson,Obat yang dipakai untuk mengobati penyakit Parkinson atau parkinsonisme,D195,Benzatropin,https://id.wikipedia.org/wiki/Benzatropin
+Q10,obat untuk penyakit Parkinson,Obat yang dipakai untuk mengobati penyakit Parkinson atau parkinsonisme,D196,Meklizina,https://id.wikipedia.org/wiki/Meklizina
+Q10,obat untuk penyakit Parkinson,Obat yang dipakai untuk mengobati penyakit Parkinson atau parkinsonisme,D199,Klazomania,https://id.wikipedia.org/wiki/Klazomania
+Q10,obat untuk penyakit Parkinson,Obat yang dipakai untuk mengobati penyakit Parkinson atau parkinsonisme,D201,Neuralgia pascaherpes,https://id.wikipedia.org/wiki/Neuralgia_pascaherpes
+Q10,obat untuk penyakit Parkinson,Obat yang dipakai untuk mengobati penyakit Parkinson atau parkinsonisme,D206,Bicara pelo,https://id.wikipedia.org/wiki/Bicara_pelo
+Q10,obat untuk penyakit Parkinson,Obat yang dipakai untuk mengobati penyakit Parkinson atau parkinsonisme,D210,Disfungsi otonom,https://id.wikipedia.org/wiki/Disfungsi_otonom
+Q10,obat untuk penyakit Parkinson,Obat yang dipakai untuk mengobati penyakit Parkinson atau parkinsonisme,D211,Penyakit Alzheimer,https://id.wikipedia.org/wiki/Penyakit_Alzheimer
+Q10,obat untuk penyakit Parkinson,Obat yang dipakai untuk mengobati penyakit Parkinson atau parkinsonisme,D216,Neurodegenerasi terkait pantotenat kinase,https://id.wikipedia.org/wiki/Neurodegenerasi_terkait_pantotenat_kinase
+Q10,obat untuk penyakit Parkinson,Obat yang dipakai untuk mengobati penyakit Parkinson atau parkinsonisme,D218,Penyakit Parkinson,https://id.wikipedia.org/wiki/Penyakit_Parkinson
+Q11,epilepsi,Epilepsi atau salah satu jenis epilepsi,D9,Pilek,https://id.wikipedia.org/wiki/Pilek
+Q11,epilepsi,Epilepsi atau salah satu jenis epilepsi,D38,EpiPulse,https://id.wikipedia.org/wiki/EpiPulse
+Q11,epilepsi,Epilepsi atau salah satu jenis epilepsi,D43,Taenia solium,https://id.wikipedia.org/wiki/Taenia_solium
+Q11,epilepsi,Epilepsi atau salah satu jenis epilepsi,D49,Stupor,https://id.wikipedia.org/wiki/Stupor
+Q11,epilepsi,Epilepsi atau salah satu jenis epilepsi,D65,Terapi pemaparan,https://id.wikipedia.org/wiki/Terapi_pemaparan
+Q11,epilepsi,Epilepsi atau salah satu jenis epilepsi,D75,Fetisisme kaki,https://id.wikipedia.org/wiki/Fetisisme_kaki
+Q11,epilepsi,Epilepsi atau salah satu jenis epilepsi,D76,Skizofrenia,https://id.wikipedia.org/wiki/Skizofrenia
+Q11,epilepsi,Epilepsi atau salah satu jenis epilepsi,D102,Gizi dan kehamilan,https://id.wikipedia.org/wiki/Gizi_dan_kehamilan
+Q11,epilepsi,Epilepsi atau salah satu jenis epilepsi,D184,Epilepsi pascatrauma,https://id.wikipedia.org/wiki/Epilepsi_pascatrauma
+Q11,epilepsi,Epilepsi atau salah satu jenis epilepsi,D186,Epilepsi,https://id.wikipedia.org/wiki/Epilepsi
+Q11,epilepsi,Epilepsi atau salah satu jenis epilepsi,D188,Chronic Solvent-Induced Encephalopathy,https://id.wikipedia.org/wiki/Chronic_Solvent-Induced_Encephalopathy
+Q11,epilepsi,Epilepsi atau salah satu jenis epilepsi,D191,Mikropsia,https://id.wikipedia.org/wiki/Mikropsia
+Q11,epilepsi,Epilepsi atau salah satu jenis epilepsi,D199,Klazomania,https://id.wikipedia.org/wiki/Klazomania
+Q11,epilepsi,Epilepsi atau salah satu jenis epilepsi,D200,Epilepsi fotosensitif,https://id.wikipedia.org/wiki/Epilepsi_fotosensitif
+Q11,epilepsi,Epilepsi atau salah satu jenis epilepsi,D211,Penyakit Alzheimer,https://id.wikipedia.org/wiki/Penyakit_Alzheimer
+Q12,stroke,Penyakit strok (termasuk strok ringan),D49,Stupor,https://id.wikipedia.org/wiki/Stupor
+Q12,stroke,Penyakit strok (termasuk strok ringan),D65,Terapi pemaparan,https://id.wikipedia.org/wiki/Terapi_pemaparan
+Q12,stroke,Penyakit strok (termasuk strok ringan),D70,Parafrenia,https://id.wikipedia.org/wiki/Parafrenia
+Q12,stroke,Penyakit strok (termasuk strok ringan),D142,Sakit gigi,https://id.wikipedia.org/wiki/Sakit_gigi
+Q12,stroke,Penyakit strok (termasuk strok ringan),D184,Epilepsi pascatrauma,https://id.wikipedia.org/wiki/Epilepsi_pascatrauma
+Q12,stroke,Penyakit strok (termasuk strok ringan),D186,Epilepsi,https://id.wikipedia.org/wiki/Epilepsi
+Q12,stroke,Penyakit strok (termasuk strok ringan),D193,Spondilosis lumbal,https://id.wikipedia.org/wiki/Spondilosis_lumbal
+Q12,stroke,Penyakit strok (termasuk strok ringan),D194,Bell's palsy,https://id.wikipedia.org/wiki/Bell%27s_palsy
+Q12,stroke,Penyakit strok (termasuk strok ringan),D198,Strok,https://id.wikipedia.org/wiki/Strok
+Q12,stroke,Penyakit strok (termasuk strok ringan),D205,Hidrosefalus,https://id.wikipedia.org/wiki/Hidrosefalus
+Q12,stroke,Penyakit strok (termasuk strok ringan),D206,Bicara pelo,https://id.wikipedia.org/wiki/Bicara_pelo
+Q12,stroke,Penyakit strok (termasuk strok ringan),D211,Penyakit Alzheimer,https://id.wikipedia.org/wiki/Penyakit_Alzheimer
+Q12,stroke,Penyakit strok (termasuk strok ringan),D212,Serangan iskemik sementara,https://id.wikipedia.org/wiki/Serangan_iskemik_sementara
+Q12,stroke,Penyakit strok (termasuk strok ringan),D213,Leukoaraiosis,https://id.wikipedia.org/wiki/Leukoaraiosis
+Q12,stroke,Penyakit strok (termasuk strok ringan),D218,Penyakit Parkinson,https://id.wikipedia.org/wiki/Penyakit_Parkinson
+Q13,kenapa perut mulas dan sering buang air besar cair,Penyakit yang gejala utamanya buang air besar cair atau diare,D18,Askariasis,https://id.wikipedia.org/wiki/Askariasis
+Q13,kenapa perut mulas dan sering buang air besar cair,Penyakit yang gejala utamanya buang air besar cair atau diare,D19,Infeksi klamidia,https://id.wikipedia.org/wiki/Infeksi_klamidia
+Q13,kenapa perut mulas dan sering buang air besar cair,Penyakit yang gejala utamanya buang air besar cair atau diare,D34,Kolera,https://id.wikipedia.org/wiki/Kolera
+Q13,kenapa perut mulas dan sering buang air besar cair,Penyakit yang gejala utamanya buang air besar cair atau diare,D86,Urolagnia,https://id.wikipedia.org/wiki/Urolagnia
+Q13,kenapa perut mulas dan sering buang air besar cair,Penyakit yang gejala utamanya buang air besar cair atau diare,D100,Marasmus,https://id.wikipedia.org/wiki/Marasmus
+Q13,kenapa perut mulas dan sering buang air besar cair,Penyakit yang gejala utamanya buang air besar cair atau diare,D120,Busung lapar,https://id.wikipedia.org/wiki/Busung_lapar
+Q13,kenapa perut mulas dan sering buang air besar cair,Penyakit yang gejala utamanya buang air besar cair atau diare,D121,Haus,https://id.wikipedia.org/wiki/Haus
+Q13,kenapa perut mulas dan sering buang air besar cair,Penyakit yang gejala utamanya buang air besar cair atau diare,D138,Nyeri ulu hati,https://id.wikipedia.org/wiki/Nyeri_ulu_hati
+Q13,kenapa perut mulas dan sering buang air besar cair,Penyakit yang gejala utamanya buang air besar cair atau diare,D141,Hemoroid,https://id.wikipedia.org/wiki/Hemoroid
+Q13,kenapa perut mulas dan sering buang air besar cair,Penyakit yang gejala utamanya buang air besar cair atau diare,D142,Sakit gigi,https://id.wikipedia.org/wiki/Sakit_gigi
+Q13,kenapa perut mulas dan sering buang air besar cair,Penyakit yang gejala utamanya buang air besar cair atau diare,D144,Divertikulitis,https://id.wikipedia.org/wiki/Divertikulitis
+Q13,kenapa perut mulas dan sering buang air besar cair,Penyakit yang gejala utamanya buang air besar cair atau diare,D148,Sindrom iritasi usus,https://id.wikipedia.org/wiki/Sindrom_iritasi_usus
+Q13,kenapa perut mulas dan sering buang air besar cair,Penyakit yang gejala utamanya buang air besar cair atau diare,D163,Fistula ani,https://id.wikipedia.org/wiki/Fistula_ani
+Q13,kenapa perut mulas dan sering buang air besar cair,Penyakit yang gejala utamanya buang air besar cair atau diare,D164,Karies gigi,https://id.wikipedia.org/wiki/Karies_gigi
+Q13,kenapa perut mulas dan sering buang air besar cair,Penyakit yang gejala utamanya buang air besar cair atau diare,D165,Hiperklorhidria,https://id.wikipedia.org/wiki/Hiperklorhidria
+Q13,kenapa perut mulas dan sering buang air besar cair,Penyakit yang gejala utamanya buang air besar cair atau diare,D166,Perut kembung,https://id.wikipedia.org/wiki/Perut_kembung
+Q13,kenapa perut mulas dan sering buang air besar cair,Penyakit yang gejala utamanya buang air besar cair atau diare,D169,Diare,https://id.wikipedia.org/wiki/Diare
+Q13,kenapa perut mulas dan sering buang air besar cair,Penyakit yang gejala utamanya buang air besar cair atau diare,D173,Hernia femoralis,https://id.wikipedia.org/wiki/Hernia_femoralis
+Q13,kenapa perut mulas dan sering buang air besar cair,Penyakit yang gejala utamanya buang air besar cair atau diare,D177,Penyakit radang usus,https://id.wikipedia.org/wiki/Penyakit_radang_usus
+Q13,kenapa perut mulas dan sering buang air besar cair,Penyakit yang gejala utamanya buang air besar cair atau diare,D205,Hidrosefalus,https://id.wikipedia.org/wiki/Hidrosefalus
+Q14,wajah tiba-tiba lumpuh sebelah,Penyakit yang menyebabkan kelumpuhan atau kelemahan pada satu sisi wajah,D21,Biang keringat,https://id.wikipedia.org/wiki/Biang_keringat
+Q14,wajah tiba-tiba lumpuh sebelah,Penyakit yang menyebabkan kelumpuhan atau kelemahan pada satu sisi wajah,D36,Leptospirosis,https://id.wikipedia.org/wiki/Leptospirosis
+Q14,wajah tiba-tiba lumpuh sebelah,Penyakit yang menyebabkan kelumpuhan atau kelemahan pada satu sisi wajah,D41,Sifilis,https://id.wikipedia.org/wiki/Sifilis
+Q14,wajah tiba-tiba lumpuh sebelah,Penyakit yang menyebabkan kelumpuhan atau kelemahan pada satu sisi wajah,D76,Skizofrenia,https://id.wikipedia.org/wiki/Skizofrenia
+Q14,wajah tiba-tiba lumpuh sebelah,Penyakit yang menyebabkan kelumpuhan atau kelemahan pada satu sisi wajah,D142,Sakit gigi,https://id.wikipedia.org/wiki/Sakit_gigi
+Q14,wajah tiba-tiba lumpuh sebelah,Penyakit yang menyebabkan kelumpuhan atau kelemahan pada satu sisi wajah,D150,Ileus,https://id.wikipedia.org/wiki/Ileus
+Q14,wajah tiba-tiba lumpuh sebelah,Penyakit yang menyebabkan kelumpuhan atau kelemahan pada satu sisi wajah,D181,Neuralgia,https://id.wikipedia.org/wiki/Neuralgia
+Q14,wajah tiba-tiba lumpuh sebelah,Penyakit yang menyebabkan kelumpuhan atau kelemahan pada satu sisi wajah,D185,Sindrom Ramsay Hunt,https://id.wikipedia.org/wiki/Sindrom_Ramsay_Hunt
+Q14,wajah tiba-tiba lumpuh sebelah,Penyakit yang menyebabkan kelumpuhan atau kelemahan pada satu sisi wajah,D186,Epilepsi,https://id.wikipedia.org/wiki/Epilepsi
+Q14,wajah tiba-tiba lumpuh sebelah,Penyakit yang menyebabkan kelumpuhan atau kelemahan pada satu sisi wajah,D194,Bell's palsy,https://id.wikipedia.org/wiki/Bell%27s_palsy
+Q14,wajah tiba-tiba lumpuh sebelah,Penyakit yang menyebabkan kelumpuhan atau kelemahan pada satu sisi wajah,D196,Meklizina,https://id.wikipedia.org/wiki/Meklizina
+Q14,wajah tiba-tiba lumpuh sebelah,Penyakit yang menyebabkan kelumpuhan atau kelemahan pada satu sisi wajah,D197,Hemiparesis,https://id.wikipedia.org/wiki/Hemiparesis
+Q14,wajah tiba-tiba lumpuh sebelah,Penyakit yang menyebabkan kelumpuhan atau kelemahan pada satu sisi wajah,D199,Klazomania,https://id.wikipedia.org/wiki/Klazomania
+Q14,wajah tiba-tiba lumpuh sebelah,Penyakit yang menyebabkan kelumpuhan atau kelemahan pada satu sisi wajah,D200,Epilepsi fotosensitif,https://id.wikipedia.org/wiki/Epilepsi_fotosensitif
+Q14,wajah tiba-tiba lumpuh sebelah,Penyakit yang menyebabkan kelumpuhan atau kelemahan pada satu sisi wajah,D206,Bicara pelo,https://id.wikipedia.org/wiki/Bicara_pelo
+Q14,wajah tiba-tiba lumpuh sebelah,Penyakit yang menyebabkan kelumpuhan atau kelemahan pada satu sisi wajah,D208,Neuralgia trigeminal,https://id.wikipedia.org/wiki/Neuralgia_trigeminal
+Q14,wajah tiba-tiba lumpuh sebelah,Penyakit yang menyebabkan kelumpuhan atau kelemahan pada satu sisi wajah,D212,Serangan iskemik sementara,https://id.wikipedia.org/wiki/Serangan_iskemik_sementara
+Q14,wajah tiba-tiba lumpuh sebelah,Penyakit yang menyebabkan kelumpuhan atau kelemahan pada satu sisi wajah,D215,Penyakit Minamata,https://id.wikipedia.org/wiki/Penyakit_Minamata
+Q14,wajah tiba-tiba lumpuh sebelah,Penyakit yang menyebabkan kelumpuhan atau kelemahan pada satu sisi wajah,D218,Penyakit Parkinson,https://id.wikipedia.org/wiki/Penyakit_Parkinson
+Q14,wajah tiba-tiba lumpuh sebelah,Penyakit yang menyebabkan kelumpuhan atau kelemahan pada satu sisi wajah,D222,Polio,https://id.wikipedia.org/wiki/Polio
+Q15,orang tua mulai pikun dan lupa nama anggota keluarganya,Penyakit atau kondisi pada lansia yang menyebabkan demensia atau penurunan daya ingat,D9,Pilek,https://id.wikipedia.org/wiki/Pilek
+Q15,orang tua mulai pikun dan lupa nama anggota keluarganya,Penyakit atau kondisi pada lansia yang menyebabkan demensia atau penurunan daya ingat,D14,Penularan penyakit,https://id.wikipedia.org/wiki/Penularan_penyakit
+Q15,orang tua mulai pikun dan lupa nama anggota keluarganya,Penyakit atau kondisi pada lansia yang menyebabkan demensia atau penurunan daya ingat,D22,Aktinomikosis,https://id.wikipedia.org/wiki/Aktinomikosis
+Q15,orang tua mulai pikun dan lupa nama anggota keluarganya,Penyakit atau kondisi pada lansia yang menyebabkan demensia atau penurunan daya ingat,D32,AIDS,https://id.wikipedia.org/wiki/AIDS
+Q15,orang tua mulai pikun dan lupa nama anggota keluarganya,Penyakit atau kondisi pada lansia yang menyebabkan demensia atau penurunan daya ingat,D47,Sistem terapi untuk trauma,https://id.wikipedia.org/wiki/Sistem_terapi_untuk_trauma
+Q15,orang tua mulai pikun dan lupa nama anggota keluarganya,Penyakit atau kondisi pada lansia yang menyebabkan demensia atau penurunan daya ingat,D48,Gangguan afektif musiman,https://id.wikipedia.org/wiki/Gangguan_afektif_musiman
+Q15,orang tua mulai pikun dan lupa nama anggota keluarganya,Penyakit atau kondisi pada lansia yang menyebabkan demensia atau penurunan daya ingat,D59,Distorsi kognitif,https://id.wikipedia.org/wiki/Distorsi_kognitif
+Q15,orang tua mulai pikun dan lupa nama anggota keluarganya,Penyakit atau kondisi pada lansia yang menyebabkan demensia atau penurunan daya ingat,D69,Gangguan fetisistik,https://id.wikipedia.org/wiki/Gangguan_fetisistik
+Q15,orang tua mulai pikun dan lupa nama anggota keluarganya,Penyakit atau kondisi pada lansia yang menyebabkan demensia atau penurunan daya ingat,D76,Skizofrenia,https://id.wikipedia.org/wiki/Skizofrenia
+Q15,orang tua mulai pikun dan lupa nama anggota keluarganya,Penyakit atau kondisi pada lansia yang menyebabkan demensia atau penurunan daya ingat,D84,Gangguan kecemasan menyeluruh,https://id.wikipedia.org/wiki/Gangguan_kecemasan_menyeluruh
+Q15,orang tua mulai pikun dan lupa nama anggota keluarganya,Penyakit atau kondisi pada lansia yang menyebabkan demensia atau penurunan daya ingat,D120,Busung lapar,https://id.wikipedia.org/wiki/Busung_lapar
+Q15,orang tua mulai pikun dan lupa nama anggota keluarganya,Penyakit atau kondisi pada lansia yang menyebabkan demensia atau penurunan daya ingat,D123,Obesitas anak,https://id.wikipedia.org/wiki/Obesitas_anak
+Q15,orang tua mulai pikun dan lupa nama anggota keluarganya,Penyakit atau kondisi pada lansia yang menyebabkan demensia atau penurunan daya ingat,D149,Hepatitis E,https://id.wikipedia.org/wiki/Hepatitis_E
+Q15,orang tua mulai pikun dan lupa nama anggota keluarganya,Penyakit atau kondisi pada lansia yang menyebabkan demensia atau penurunan daya ingat,D175,Sindrom Ruminasi,https://id.wikipedia.org/wiki/Sindrom_Ruminasi
+Q15,orang tua mulai pikun dan lupa nama anggota keluarganya,Penyakit atau kondisi pada lansia yang menyebabkan demensia atau penurunan daya ingat,D186,Epilepsi,https://id.wikipedia.org/wiki/Epilepsi
+Q15,orang tua mulai pikun dan lupa nama anggota keluarganya,Penyakit atau kondisi pada lansia yang menyebabkan demensia atau penurunan daya ingat,D188,Chronic Solvent-Induced Encephalopathy,https://id.wikipedia.org/wiki/Chronic_Solvent-Induced_Encephalopathy
+Q15,orang tua mulai pikun dan lupa nama anggota keluarganya,Penyakit atau kondisi pada lansia yang menyebabkan demensia atau penurunan daya ingat,D200,Epilepsi fotosensitif,https://id.wikipedia.org/wiki/Epilepsi_fotosensitif
+Q15,orang tua mulai pikun dan lupa nama anggota keluarganya,Penyakit atau kondisi pada lansia yang menyebabkan demensia atau penurunan daya ingat,D211,Penyakit Alzheimer,https://id.wikipedia.org/wiki/Penyakit_Alzheimer
+Q15,orang tua mulai pikun dan lupa nama anggota keluarganya,Penyakit atau kondisi pada lansia yang menyebabkan demensia atau penurunan daya ingat,D218,Penyakit Parkinson,https://id.wikipedia.org/wiki/Penyakit_Parkinson
+Q15,orang tua mulai pikun dan lupa nama anggota keluarganya,Penyakit atau kondisi pada lansia yang menyebabkan demensia atau penurunan daya ingat,D221,Sindrom Kleine-Levin,https://id.wikipedia.org/wiki/Sindrom_Kleine-Levin
+Q15,orang tua mulai pikun dan lupa nama anggota keluarganya,Penyakit atau kondisi pada lansia yang menyebabkan demensia atau penurunan daya ingat,D222,Polio,https://id.wikipedia.org/wiki/Polio
+Q16,merasa sedih terus-menerus dan kehilangan minat melakukan apa pun,Gangguan depresi atau gejala hilangnya minat dan kesenangan,D47,Sistem terapi untuk trauma,https://id.wikipedia.org/wiki/Sistem_terapi_untuk_trauma
+Q16,merasa sedih terus-menerus dan kehilangan minat melakukan apa pun,Gangguan depresi atau gejala hilangnya minat dan kesenangan,D48,Gangguan afektif musiman,https://id.wikipedia.org/wiki/Gangguan_afektif_musiman
+Q16,merasa sedih terus-menerus dan kehilangan minat melakukan apa pun,Gangguan depresi atau gejala hilangnya minat dan kesenangan,D49,Stupor,https://id.wikipedia.org/wiki/Stupor
+Q16,merasa sedih terus-menerus dan kehilangan minat melakukan apa pun,Gangguan depresi atau gejala hilangnya minat dan kesenangan,D51,Kewawasan,https://id.wikipedia.org/wiki/Kewawasan
+Q16,merasa sedih terus-menerus dan kehilangan minat melakukan apa pun,Gangguan depresi atau gejala hilangnya minat dan kesenangan,D56,Daftar parafilia,https://id.wikipedia.org/wiki/Daftar_parafilia
+Q16,merasa sedih terus-menerus dan kehilangan minat melakukan apa pun,Gangguan depresi atau gejala hilangnya minat dan kesenangan,D58,Gangguan depresi mayor,https://id.wikipedia.org/wiki/Gangguan_depresi_mayor
+Q16,merasa sedih terus-menerus dan kehilangan minat melakukan apa pun,Gangguan depresi atau gejala hilangnya minat dan kesenangan,D59,Distorsi kognitif,https://id.wikipedia.org/wiki/Distorsi_kognitif
+Q16,merasa sedih terus-menerus dan kehilangan minat melakukan apa pun,Gangguan depresi atau gejala hilangnya minat dan kesenangan,D66,Anhedonia,https://id.wikipedia.org/wiki/Anhedonia
+Q16,merasa sedih terus-menerus dan kehilangan minat melakukan apa pun,Gangguan depresi atau gejala hilangnya minat dan kesenangan,D71,Logoterapi,https://id.wikipedia.org/wiki/Logoterapi
+Q16,merasa sedih terus-menerus dan kehilangan minat melakukan apa pun,Gangguan depresi atau gejala hilangnya minat dan kesenangan,D72,Gangguan stres pascatrauma,https://id.wikipedia.org/wiki/Gangguan_stres_pascatrauma
+Q16,merasa sedih terus-menerus dan kehilangan minat melakukan apa pun,Gangguan depresi atau gejala hilangnya minat dan kesenangan,D75,Fetisisme kaki,https://id.wikipedia.org/wiki/Fetisisme_kaki
+Q16,merasa sedih terus-menerus dan kehilangan minat melakukan apa pun,Gangguan depresi atau gejala hilangnya minat dan kesenangan,D84,Gangguan kecemasan menyeluruh,https://id.wikipedia.org/wiki/Gangguan_kecemasan_menyeluruh
+Q16,merasa sedih terus-menerus dan kehilangan minat melakukan apa pun,Gangguan depresi atau gejala hilangnya minat dan kesenangan,D121,Haus,https://id.wikipedia.org/wiki/Haus
+Q16,merasa sedih terus-menerus dan kehilangan minat melakukan apa pun,Gangguan depresi atau gejala hilangnya minat dan kesenangan,D124,Anoreksia (gejala),https://id.wikipedia.org/wiki/Anoreksia_(gejala)
+Q16,merasa sedih terus-menerus dan kehilangan minat melakukan apa pun,Gangguan depresi atau gejala hilangnya minat dan kesenangan,D142,Sakit gigi,https://id.wikipedia.org/wiki/Sakit_gigi
+Q16,merasa sedih terus-menerus dan kehilangan minat melakukan apa pun,Gangguan depresi atau gejala hilangnya minat dan kesenangan,D179,Neurotoksisitas,https://id.wikipedia.org/wiki/Neurotoksisitas
+Q16,merasa sedih terus-menerus dan kehilangan minat melakukan apa pun,Gangguan depresi atau gejala hilangnya minat dan kesenangan,D188,Chronic Solvent-Induced Encephalopathy,https://id.wikipedia.org/wiki/Chronic_Solvent-Induced_Encephalopathy
+Q16,merasa sedih terus-menerus dan kehilangan minat melakukan apa pun,Gangguan depresi atau gejala hilangnya minat dan kesenangan,D190,Skiatika,https://id.wikipedia.org/wiki/Skiatika
+Q16,merasa sedih terus-menerus dan kehilangan minat melakukan apa pun,Gangguan depresi atau gejala hilangnya minat dan kesenangan,D207,Penyakit degeneratif saraf,https://id.wikipedia.org/wiki/Penyakit_degeneratif_saraf
+Q16,merasa sedih terus-menerus dan kehilangan minat melakukan apa pun,Gangguan depresi atau gejala hilangnya minat dan kesenangan,D208,Neuralgia trigeminal,https://id.wikipedia.org/wiki/Neuralgia_trigeminal
+Q16,merasa sedih terus-menerus dan kehilangan minat melakukan apa pun,Gangguan depresi atau gejala hilangnya minat dan kesenangan,D211,Penyakit Alzheimer,https://id.wikipedia.org/wiki/Penyakit_Alzheimer
+Q17,luka lepuh di bibir yang menular lewat ciuman,Infeksi yang menimbulkan lepuh di bibir atau mulut dan menular lewat kontak langsung,D9,Pilek,https://id.wikipedia.org/wiki/Pilek
+Q17,luka lepuh di bibir yang menular lewat ciuman,Infeksi yang menimbulkan lepuh di bibir atau mulut dan menular lewat kontak langsung,D11,Cacing parasit,https://id.wikipedia.org/wiki/Cacing_parasit
+Q17,luka lepuh di bibir yang menular lewat ciuman,Infeksi yang menimbulkan lepuh di bibir atau mulut dan menular lewat kontak langsung,D13,Herpes genital,https://id.wikipedia.org/wiki/Herpes_genital
+Q17,luka lepuh di bibir yang menular lewat ciuman,Infeksi yang menimbulkan lepuh di bibir atau mulut dan menular lewat kontak langsung,D19,Infeksi klamidia,https://id.wikipedia.org/wiki/Infeksi_klamidia
+Q17,luka lepuh di bibir yang menular lewat ciuman,Infeksi yang menimbulkan lepuh di bibir atau mulut dan menular lewat kontak langsung,D21,Biang keringat,https://id.wikipedia.org/wiki/Biang_keringat
+Q17,luka lepuh di bibir yang menular lewat ciuman,Infeksi yang menimbulkan lepuh di bibir atau mulut dan menular lewat kontak langsung,D22,Aktinomikosis,https://id.wikipedia.org/wiki/Aktinomikosis
+Q17,luka lepuh di bibir yang menular lewat ciuman,Infeksi yang menimbulkan lepuh di bibir atau mulut dan menular lewat kontak langsung,D27,Globalisasi dan penyakit,https://id.wikipedia.org/wiki/Globalisasi_dan_penyakit
+Q17,luka lepuh di bibir yang menular lewat ciuman,Infeksi yang menimbulkan lepuh di bibir atau mulut dan menular lewat kontak langsung,D35,Herpes oral,https://id.wikipedia.org/wiki/Herpes_oral
+Q17,luka lepuh di bibir yang menular lewat ciuman,Infeksi yang menimbulkan lepuh di bibir atau mulut dan menular lewat kontak langsung,D36,Leptospirosis,https://id.wikipedia.org/wiki/Leptospirosis
+Q17,luka lepuh di bibir yang menular lewat ciuman,Infeksi yang menimbulkan lepuh di bibir atau mulut dan menular lewat kontak langsung,D39,Herpes simpleks,https://id.wikipedia.org/wiki/Herpes_simpleks
+Q17,luka lepuh di bibir yang menular lewat ciuman,Infeksi yang menimbulkan lepuh di bibir atau mulut dan menular lewat kontak langsung,D41,Sifilis,https://id.wikipedia.org/wiki/Sifilis
+Q17,luka lepuh di bibir yang menular lewat ciuman,Infeksi yang menimbulkan lepuh di bibir atau mulut dan menular lewat kontak langsung,D137,Gondongan,https://id.wikipedia.org/wiki/Gondongan
+Q17,luka lepuh di bibir yang menular lewat ciuman,Infeksi yang menimbulkan lepuh di bibir atau mulut dan menular lewat kontak langsung,D142,Sakit gigi,https://id.wikipedia.org/wiki/Sakit_gigi
+Q17,luka lepuh di bibir yang menular lewat ciuman,Infeksi yang menimbulkan lepuh di bibir atau mulut dan menular lewat kontak langsung,D158,Hepatitis C,https://id.wikipedia.org/wiki/Hepatitis_C
+Q17,luka lepuh di bibir yang menular lewat ciuman,Infeksi yang menimbulkan lepuh di bibir atau mulut dan menular lewat kontak langsung,D192,Rabies,https://id.wikipedia.org/wiki/Rabies
+Q17,luka lepuh di bibir yang menular lewat ciuman,Infeksi yang menimbulkan lepuh di bibir atau mulut dan menular lewat kontak langsung,D206,Bicara pelo,https://id.wikipedia.org/wiki/Bicara_pelo
+Q17,luka lepuh di bibir yang menular lewat ciuman,Infeksi yang menimbulkan lepuh di bibir atau mulut dan menular lewat kontak langsung,D222,Polio,https://id.wikipedia.org/wiki/Polio
+Q18,anak terlalu gemuk apa bahayanya,Obesitas pada anak serta penyebab atau dampaknya,D9,Pilek,https://id.wikipedia.org/wiki/Pilek
+Q18,anak terlalu gemuk apa bahayanya,Obesitas pada anak serta penyebab atau dampaknya,D15,Batuk rejan,https://id.wikipedia.org/wiki/Batuk_rejan
+Q18,anak terlalu gemuk apa bahayanya,Obesitas pada anak serta penyebab atau dampaknya,D44,Demam berdarah dengue,https://id.wikipedia.org/wiki/Demam_berdarah_dengue
+Q18,anak terlalu gemuk apa bahayanya,Obesitas pada anak serta penyebab atau dampaknya,D47,Sistem terapi untuk trauma,https://id.wikipedia.org/wiki/Sistem_terapi_untuk_trauma
+Q18,anak terlalu gemuk apa bahayanya,Obesitas pada anak serta penyebab atau dampaknya,D51,Kewawasan,https://id.wikipedia.org/wiki/Kewawasan
+Q18,anak terlalu gemuk apa bahayanya,Obesitas pada anak serta penyebab atau dampaknya,D56,Daftar parafilia,https://id.wikipedia.org/wiki/Daftar_parafilia
+Q18,anak terlalu gemuk apa bahayanya,Obesitas pada anak serta penyebab atau dampaknya,D91,Pengobatan antiobesitas,https://id.wikipedia.org/wiki/Pengobatan_antiobesitas
+Q18,anak terlalu gemuk apa bahayanya,Obesitas pada anak serta penyebab atau dampaknya,D100,Marasmus,https://id.wikipedia.org/wiki/Marasmus
+Q18,anak terlalu gemuk apa bahayanya,Obesitas pada anak serta penyebab atau dampaknya,D101,Lemak tak jenuh,https://id.wikipedia.org/wiki/Lemak_tak_jenuh
+Q18,anak terlalu gemuk apa bahayanya,Obesitas pada anak serta penyebab atau dampaknya,D102,Gizi dan kehamilan,https://id.wikipedia.org/wiki/Gizi_dan_kehamilan
+Q18,anak terlalu gemuk apa bahayanya,Obesitas pada anak serta penyebab atau dampaknya,D106,Obesitas di Indonesia,https://id.wikipedia.org/wiki/Obesitas_di_Indonesia
+Q18,anak terlalu gemuk apa bahayanya,Obesitas pada anak serta penyebab atau dampaknya,D115,Gizi manusia,https://id.wikipedia.org/wiki/Gizi_manusia
+Q18,anak terlalu gemuk apa bahayanya,Obesitas pada anak serta penyebab atau dampaknya,D119,Waktu layar,https://id.wikipedia.org/wiki/Waktu_layar
+Q18,anak terlalu gemuk apa bahayanya,Obesitas pada anak serta penyebab atau dampaknya,D120,Busung lapar,https://id.wikipedia.org/wiki/Busung_lapar
+Q18,anak terlalu gemuk apa bahayanya,Obesitas pada anak serta penyebab atau dampaknya,D122,Indeks glikemik,https://id.wikipedia.org/wiki/Indeks_glikemik
+Q18,anak terlalu gemuk apa bahayanya,Obesitas pada anak serta penyebab atau dampaknya,D123,Obesitas anak,https://id.wikipedia.org/wiki/Obesitas_anak
+Q18,anak terlalu gemuk apa bahayanya,Obesitas pada anak serta penyebab atau dampaknya,D124,Anoreksia (gejala),https://id.wikipedia.org/wiki/Anoreksia_(gejala)
+Q18,anak terlalu gemuk apa bahayanya,Obesitas pada anak serta penyebab atau dampaknya,D128,Asupan harian berterima,https://id.wikipedia.org/wiki/Asupan_harian_berterima
+Q18,anak terlalu gemuk apa bahayanya,Obesitas pada anak serta penyebab atau dampaknya,D144,Divertikulitis,https://id.wikipedia.org/wiki/Divertikulitis
+Q18,anak terlalu gemuk apa bahayanya,Obesitas pada anak serta penyebab atau dampaknya,D162,Hernia,https://id.wikipedia.org/wiki/Hernia
+Q18,anak terlalu gemuk apa bahayanya,Obesitas pada anak serta penyebab atau dampaknya,D166,Perut kembung,https://id.wikipedia.org/wiki/Perut_kembung
+Q18,anak terlalu gemuk apa bahayanya,Obesitas pada anak serta penyebab atau dampaknya,D186,Epilepsi,https://id.wikipedia.org/wiki/Epilepsi
+Q19,kenapa dada terasa panas seperti terbakar setelah makan,Kondisi pencernaan yang menimbulkan rasa terbakar di dada atau ulu hati akibat asam lambung,D19,Infeksi klamidia,https://id.wikipedia.org/wiki/Infeksi_klamidia
+Q19,kenapa dada terasa panas seperti terbakar setelah makan,Kondisi pencernaan yang menimbulkan rasa terbakar di dada atau ulu hati akibat asam lambung,D21,Biang keringat,https://id.wikipedia.org/wiki/Biang_keringat
+Q19,kenapa dada terasa panas seperti terbakar setelah makan,Kondisi pencernaan yang menimbulkan rasa terbakar di dada atau ulu hati akibat asam lambung,D35,Herpes oral,https://id.wikipedia.org/wiki/Herpes_oral
+Q19,kenapa dada terasa panas seperti terbakar setelah makan,Kondisi pencernaan yang menimbulkan rasa terbakar di dada atau ulu hati akibat asam lambung,D36,Leptospirosis,https://id.wikipedia.org/wiki/Leptospirosis
+Q19,kenapa dada terasa panas seperti terbakar setelah makan,Kondisi pencernaan yang menimbulkan rasa terbakar di dada atau ulu hati akibat asam lambung,D96,Serat pangan,https://id.wikipedia.org/wiki/Serat_pangan
+Q19,kenapa dada terasa panas seperti terbakar setelah makan,Kondisi pencernaan yang menimbulkan rasa terbakar di dada atau ulu hati akibat asam lambung,D102,Gizi dan kehamilan,https://id.wikipedia.org/wiki/Gizi_dan_kehamilan
+Q19,kenapa dada terasa panas seperti terbakar setelah makan,Kondisi pencernaan yang menimbulkan rasa terbakar di dada atau ulu hati akibat asam lambung,D122,Indeks glikemik,https://id.wikipedia.org/wiki/Indeks_glikemik
+Q19,kenapa dada terasa panas seperti terbakar setelah makan,Kondisi pencernaan yang menimbulkan rasa terbakar di dada atau ulu hati akibat asam lambung,D124,Anoreksia (gejala),https://id.wikipedia.org/wiki/Anoreksia_(gejala)
+Q19,kenapa dada terasa panas seperti terbakar setelah makan,Kondisi pencernaan yang menimbulkan rasa terbakar di dada atau ulu hati akibat asam lambung,D132,Air minum,https://id.wikipedia.org/wiki/Air_minum
+Q19,kenapa dada terasa panas seperti terbakar setelah makan,Kondisi pencernaan yang menimbulkan rasa terbakar di dada atau ulu hati akibat asam lambung,D136,Hernia diapharagmatika,https://id.wikipedia.org/wiki/Hernia_diapharagmatika
+Q19,kenapa dada terasa panas seperti terbakar setelah makan,Kondisi pencernaan yang menimbulkan rasa terbakar di dada atau ulu hati akibat asam lambung,D138,Nyeri ulu hati,https://id.wikipedia.org/wiki/Nyeri_ulu_hati
+Q19,kenapa dada terasa panas seperti terbakar setelah makan,Kondisi pencernaan yang menimbulkan rasa terbakar di dada atau ulu hati akibat asam lambung,D142,Sakit gigi,https://id.wikipedia.org/wiki/Sakit_gigi
+Q19,kenapa dada terasa panas seperti terbakar setelah makan,Kondisi pencernaan yang menimbulkan rasa terbakar di dada atau ulu hati akibat asam lambung,D144,Divertikulitis,https://id.wikipedia.org/wiki/Divertikulitis
+Q19,kenapa dada terasa panas seperti terbakar setelah makan,Kondisi pencernaan yang menimbulkan rasa terbakar di dada atau ulu hati akibat asam lambung,D146,Ruptur esofagus,https://id.wikipedia.org/wiki/Ruptur_esofagus
+Q19,kenapa dada terasa panas seperti terbakar setelah makan,Kondisi pencernaan yang menimbulkan rasa terbakar di dada atau ulu hati akibat asam lambung,D155,Apendisitis,https://id.wikipedia.org/wiki/Apendisitis
+Q19,kenapa dada terasa panas seperti terbakar setelah makan,Kondisi pencernaan yang menimbulkan rasa terbakar di dada atau ulu hati akibat asam lambung,D165,Hiperklorhidria,https://id.wikipedia.org/wiki/Hiperklorhidria
+Q19,kenapa dada terasa panas seperti terbakar setelah makan,Kondisi pencernaan yang menimbulkan rasa terbakar di dada atau ulu hati akibat asam lambung,D166,Perut kembung,https://id.wikipedia.org/wiki/Perut_kembung
+Q19,kenapa dada terasa panas seperti terbakar setelah makan,Kondisi pencernaan yang menimbulkan rasa terbakar di dada atau ulu hati akibat asam lambung,D181,Neuralgia,https://id.wikipedia.org/wiki/Neuralgia
+Q19,kenapa dada terasa panas seperti terbakar setelah makan,Kondisi pencernaan yang menimbulkan rasa terbakar di dada atau ulu hati akibat asam lambung,D190,Skiatika,https://id.wikipedia.org/wiki/Skiatika
+Q20,terus terbayang kejadian mengerikan di masa lalu,Gangguan akibat peristiwa traumatis beserta gejala atau terapinya,D24,Sindrom pernapasan Timur Tengah,https://id.wikipedia.org/wiki/Sindrom_pernapasan_Timur_Tengah
+Q20,terus terbayang kejadian mengerikan di masa lalu,Gangguan akibat peristiwa traumatis beserta gejala atau terapinya,D26,Dampak pandemi Covid-19 terhadap anak-anak,https://id.wikipedia.org/wiki/Dampak_pandemi_Covid-19_terhadap_anak-anak
+Q20,terus terbayang kejadian mengerikan di masa lalu,Gangguan akibat peristiwa traumatis beserta gejala atau terapinya,D27,Globalisasi dan penyakit,https://id.wikipedia.org/wiki/Globalisasi_dan_penyakit
+Q20,terus terbayang kejadian mengerikan di masa lalu,Gangguan akibat peristiwa traumatis beserta gejala atau terapinya,D38,EpiPulse,https://id.wikipedia.org/wiki/EpiPulse
+Q20,terus terbayang kejadian mengerikan di masa lalu,Gangguan akibat peristiwa traumatis beserta gejala atau terapinya,D47,Sistem terapi untuk trauma,https://id.wikipedia.org/wiki/Sistem_terapi_untuk_trauma
+Q20,terus terbayang kejadian mengerikan di masa lalu,Gangguan akibat peristiwa traumatis beserta gejala atau terapinya,D51,Kewawasan,https://id.wikipedia.org/wiki/Kewawasan
+Q20,terus terbayang kejadian mengerikan di masa lalu,Gangguan akibat peristiwa traumatis beserta gejala atau terapinya,D52,Formikofilia,https://id.wikipedia.org/wiki/Formikofilia
+Q20,terus terbayang kejadian mengerikan di masa lalu,Gangguan akibat peristiwa traumatis beserta gejala atau terapinya,D65,Terapi pemaparan,https://id.wikipedia.org/wiki/Terapi_pemaparan
+Q20,terus terbayang kejadian mengerikan di masa lalu,Gangguan akibat peristiwa traumatis beserta gejala atau terapinya,D72,Gangguan stres pascatrauma,https://id.wikipedia.org/wiki/Gangguan_stres_pascatrauma
+Q20,terus terbayang kejadian mengerikan di masa lalu,Gangguan akibat peristiwa traumatis beserta gejala atau terapinya,D76,Skizofrenia,https://id.wikipedia.org/wiki/Skizofrenia
+Q20,terus terbayang kejadian mengerikan di masa lalu,Gangguan akibat peristiwa traumatis beserta gejala atau terapinya,D78,Gangguan kecemasan terhadap penyakit,https://id.wikipedia.org/wiki/Gangguan_kecemasan_terhadap_penyakit
+Q20,terus terbayang kejadian mengerikan di masa lalu,Gangguan akibat peristiwa traumatis beserta gejala atau terapinya,D80,Kegilaan,https://id.wikipedia.org/wiki/Kegilaan
+Q20,terus terbayang kejadian mengerikan di masa lalu,Gangguan akibat peristiwa traumatis beserta gejala atau terapinya,D110,Diversifikasi pangan,https://id.wikipedia.org/wiki/Diversifikasi_pangan
+Q20,terus terbayang kejadian mengerikan di masa lalu,Gangguan akibat peristiwa traumatis beserta gejala atau terapinya,D131,Epidemiologi gizi,https://id.wikipedia.org/wiki/Epidemiologi_gizi
+Q20,terus terbayang kejadian mengerikan di masa lalu,Gangguan akibat peristiwa traumatis beserta gejala atau terapinya,D149,Hepatitis E,https://id.wikipedia.org/wiki/Hepatitis_E
+Q20,terus terbayang kejadian mengerikan di masa lalu,Gangguan akibat peristiwa traumatis beserta gejala atau terapinya,D152,Hepatitis,https://id.wikipedia.org/wiki/Hepatitis
+Q20,terus terbayang kejadian mengerikan di masa lalu,Gangguan akibat peristiwa traumatis beserta gejala atau terapinya,D164,Karies gigi,https://id.wikipedia.org/wiki/Karies_gigi
+Q20,terus terbayang kejadian mengerikan di masa lalu,Gangguan akibat peristiwa traumatis beserta gejala atau terapinya,D186,Epilepsi,https://id.wikipedia.org/wiki/Epilepsi
+Q20,terus terbayang kejadian mengerikan di masa lalu,Gangguan akibat peristiwa traumatis beserta gejala atau terapinya,D191,Mikropsia,https://id.wikipedia.org/wiki/Mikropsia
+Q20,terus terbayang kejadian mengerikan di masa lalu,Gangguan akibat peristiwa traumatis beserta gejala atau terapinya,D193,Spondilosis lumbal,https://id.wikipedia.org/wiki/Spondilosis_lumbal
+Q20,terus terbayang kejadian mengerikan di masa lalu,Gangguan akibat peristiwa traumatis beserta gejala atau terapinya,D199,Klazomania,https://id.wikipedia.org/wiki/Klazomania
+Q20,terus terbayang kejadian mengerikan di masa lalu,Gangguan akibat peristiwa traumatis beserta gejala atau terapinya,D208,Neuralgia trigeminal,https://id.wikipedia.org/wiki/Neuralgia_trigeminal
+Q21,penyakit apa yang menular lewat makanan dan air kotor,Penyakit yang penularannya terutama melalui makanan atau minuman yang tercemar,D9,Pilek,https://id.wikipedia.org/wiki/Pilek
+Q21,penyakit apa yang menular lewat makanan dan air kotor,Penyakit yang penularannya terutama melalui makanan atau minuman yang tercemar,D12,Keracunan makanan,https://id.wikipedia.org/wiki/Keracunan_makanan
+Q21,penyakit apa yang menular lewat makanan dan air kotor,Penyakit yang penularannya terutama melalui makanan atau minuman yang tercemar,D14,Penularan penyakit,https://id.wikipedia.org/wiki/Penularan_penyakit
+Q21,penyakit apa yang menular lewat makanan dan air kotor,Penyakit yang penularannya terutama melalui makanan atau minuman yang tercemar,D19,Infeksi klamidia,https://id.wikipedia.org/wiki/Infeksi_klamidia
+Q21,penyakit apa yang menular lewat makanan dan air kotor,Penyakit yang penularannya terutama melalui makanan atau minuman yang tercemar,D23,Penyakit menular,https://id.wikipedia.org/wiki/Penyakit_menular
+Q21,penyakit apa yang menular lewat makanan dan air kotor,Penyakit yang penularannya terutama melalui makanan atau minuman yang tercemar,D27,Globalisasi dan penyakit,https://id.wikipedia.org/wiki/Globalisasi_dan_penyakit
+Q21,penyakit apa yang menular lewat makanan dan air kotor,Penyakit yang penularannya terutama melalui makanan atau minuman yang tercemar,D32,AIDS,https://id.wikipedia.org/wiki/AIDS
+Q21,penyakit apa yang menular lewat makanan dan air kotor,Penyakit yang penularannya terutama melalui makanan atau minuman yang tercemar,D33,Demam tifoid,https://id.wikipedia.org/wiki/Demam_tifoid
+Q21,penyakit apa yang menular lewat makanan dan air kotor,Penyakit yang penularannya terutama melalui makanan atau minuman yang tercemar,D34,Kolera,https://id.wikipedia.org/wiki/Kolera
+Q21,penyakit apa yang menular lewat makanan dan air kotor,Penyakit yang penularannya terutama melalui makanan atau minuman yang tercemar,D36,Leptospirosis,https://id.wikipedia.org/wiki/Leptospirosis
+Q21,penyakit apa yang menular lewat makanan dan air kotor,Penyakit yang penularannya terutama melalui makanan atau minuman yang tercemar,D73,Salirofilia,https://id.wikipedia.org/wiki/Salirofilia
+Q21,penyakit apa yang menular lewat makanan dan air kotor,Penyakit yang penularannya terutama melalui makanan atau minuman yang tercemar,D74,Koprofilia,https://id.wikipedia.org/wiki/Koprofilia
+Q21,penyakit apa yang menular lewat makanan dan air kotor,Penyakit yang penularannya terutama melalui makanan atau minuman yang tercemar,D86,Urolagnia,https://id.wikipedia.org/wiki/Urolagnia
+Q21,penyakit apa yang menular lewat makanan dan air kotor,Penyakit yang penularannya terutama melalui makanan atau minuman yang tercemar,D102,Gizi dan kehamilan,https://id.wikipedia.org/wiki/Gizi_dan_kehamilan
+Q21,penyakit apa yang menular lewat makanan dan air kotor,Penyakit yang penularannya terutama melalui makanan atau minuman yang tercemar,D118,Label nilai gizi,https://id.wikipedia.org/wiki/Label_nilai_gizi
+Q21,penyakit apa yang menular lewat makanan dan air kotor,Penyakit yang penularannya terutama melalui makanan atau minuman yang tercemar,D132,Air minum,https://id.wikipedia.org/wiki/Air_minum
+Q21,penyakit apa yang menular lewat makanan dan air kotor,Penyakit yang penularannya terutama melalui makanan atau minuman yang tercemar,D169,Diare,https://id.wikipedia.org/wiki/Diare
+Q21,penyakit apa yang menular lewat makanan dan air kotor,Penyakit yang penularannya terutama melalui makanan atau minuman yang tercemar,D192,Rabies,https://id.wikipedia.org/wiki/Rabies
+Q21,penyakit apa yang menular lewat makanan dan air kotor,Penyakit yang penularannya terutama melalui makanan atau minuman yang tercemar,D222,Polio,https://id.wikipedia.org/wiki/Polio
+Q22,ibu hamil sebaiknya makan apa,Kebutuhan gizi atau pola makan yang dianjurkan selama kehamilan,D8,Hepatitis B,https://id.wikipedia.org/wiki/Hepatitis_B
+Q22,ibu hamil sebaiknya makan apa,Kebutuhan gizi atau pola makan yang dianjurkan selama kehamilan,D19,Infeksi klamidia,https://id.wikipedia.org/wiki/Infeksi_klamidia
+Q22,ibu hamil sebaiknya makan apa,Kebutuhan gizi atau pola makan yang dianjurkan selama kehamilan,D32,AIDS,https://id.wikipedia.org/wiki/AIDS
+Q22,ibu hamil sebaiknya makan apa,Kebutuhan gizi atau pola makan yang dianjurkan selama kehamilan,D41,Sifilis,https://id.wikipedia.org/wiki/Sifilis
+Q22,ibu hamil sebaiknya makan apa,Kebutuhan gizi atau pola makan yang dianjurkan selama kehamilan,D83,Sindrom Munchausen melalui proksi,https://id.wikipedia.org/wiki/Sindrom_Munchausen_melalui_proksi
+Q22,ibu hamil sebaiknya makan apa,Kebutuhan gizi atau pola makan yang dianjurkan selama kehamilan,D93,Defisiensi mikronutrien,https://id.wikipedia.org/wiki/Defisiensi_mikronutrien
+Q22,ibu hamil sebaiknya makan apa,Kebutuhan gizi atau pola makan yang dianjurkan selama kehamilan,D101,Lemak tak jenuh,https://id.wikipedia.org/wiki/Lemak_tak_jenuh
+Q22,ibu hamil sebaiknya makan apa,Kebutuhan gizi atau pola makan yang dianjurkan selama kehamilan,D102,Gizi dan kehamilan,https://id.wikipedia.org/wiki/Gizi_dan_kehamilan
+Q22,ibu hamil sebaiknya makan apa,Kebutuhan gizi atau pola makan yang dianjurkan selama kehamilan,D115,Gizi manusia,https://id.wikipedia.org/wiki/Gizi_manusia
+Q22,ibu hamil sebaiknya makan apa,Kebutuhan gizi atau pola makan yang dianjurkan selama kehamilan,D116,Makanan super,https://id.wikipedia.org/wiki/Makanan_super
+Q22,ibu hamil sebaiknya makan apa,Kebutuhan gizi atau pola makan yang dianjurkan selama kehamilan,D117,Asupan Referensi Diet,https://id.wikipedia.org/wiki/Asupan_Referensi_Diet
+Q22,ibu hamil sebaiknya makan apa,Kebutuhan gizi atau pola makan yang dianjurkan selama kehamilan,D118,Label nilai gizi,https://id.wikipedia.org/wiki/Label_nilai_gizi
+Q22,ibu hamil sebaiknya makan apa,Kebutuhan gizi atau pola makan yang dianjurkan selama kehamilan,D120,Busung lapar,https://id.wikipedia.org/wiki/Busung_lapar
+Q22,ibu hamil sebaiknya makan apa,Kebutuhan gizi atau pola makan yang dianjurkan selama kehamilan,D123,Obesitas anak,https://id.wikipedia.org/wiki/Obesitas_anak
+Q22,ibu hamil sebaiknya makan apa,Kebutuhan gizi atau pola makan yang dianjurkan selama kehamilan,D134,Karbohidrat,https://id.wikipedia.org/wiki/Karbohidrat
+Q22,ibu hamil sebaiknya makan apa,Kebutuhan gizi atau pola makan yang dianjurkan selama kehamilan,D138,Nyeri ulu hati,https://id.wikipedia.org/wiki/Nyeri_ulu_hati
+Q22,ibu hamil sebaiknya makan apa,Kebutuhan gizi atau pola makan yang dianjurkan selama kehamilan,D141,Hemoroid,https://id.wikipedia.org/wiki/Hemoroid
+Q22,ibu hamil sebaiknya makan apa,Kebutuhan gizi atau pola makan yang dianjurkan selama kehamilan,D149,Hepatitis E,https://id.wikipedia.org/wiki/Hepatitis_E
+Q22,ibu hamil sebaiknya makan apa,Kebutuhan gizi atau pola makan yang dianjurkan selama kehamilan,D152,Hepatitis,https://id.wikipedia.org/wiki/Hepatitis
+Q22,ibu hamil sebaiknya makan apa,Kebutuhan gizi atau pola makan yang dianjurkan selama kehamilan,D155,Apendisitis,https://id.wikipedia.org/wiki/Apendisitis
+Q22,ibu hamil sebaiknya makan apa,Kebutuhan gizi atau pola makan yang dianjurkan selama kehamilan,D158,Hepatitis C,https://id.wikipedia.org/wiki/Hepatitis_C
+Q22,ibu hamil sebaiknya makan apa,Kebutuhan gizi atau pola makan yang dianjurkan selama kehamilan,D161,Bodong,https://id.wikipedia.org/wiki/Bodong
+Q22,ibu hamil sebaiknya makan apa,Kebutuhan gizi atau pola makan yang dianjurkan selama kehamilan,D183,Sindrom lorong karpal,https://id.wikipedia.org/wiki/Sindrom_lorong_karpal

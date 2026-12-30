@@ -1,0 +1,6 @@
+{
+  "model": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+  "kandidat": 20,
+  "detik_per_query": 3.43,
+  "sentence-transformers": "6.3.0"
+}

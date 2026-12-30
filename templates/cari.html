@@ -1,0 +1,158 @@
+{% extends 'dasar.html' %}
+{% block judul %}{% if query %}{{ query }} | {% endif %}Loket Sehat, pencarian artikel kesehatan{% endblock %}
+
+{% macro formulir() %}
+<form class="loket" action="{{ url_for('search_page') }}" method="get" id="form-cari">
+  <label for="q">Keluhan atau istilah</label>
+  <div class="isian">
+    <input id="q" name="q" type="search" value="{{ query }}" maxlength="{{ maks }}" required autocomplete="off" placeholder="contoh: anak terlalu gemuk apa bahayanya">
+    <button class="tombol" type="submit">Cari</button>
+  </div>
+  <div class="pilihan">
+    <fieldset><legend>Metode</legend>
+      {% for kunci, label in label_metode.items() %}<label class="keping"><input type="radio" name="metode" value="{{ kunci }}"{% if metode == kunci %} checked{% endif %}><span>{{ label }}</span></label>{% endfor %}
+    </fieldset>
+    <fieldset><legend>Jumlah hasil</legend>
+      {% for n in [5, 10] %}<label class="keping"><input type="radio" name="k" value="{{ n }}"{% if k == n %} checked{% endif %}><span>{{ n }}</span></label>{% endfor %}
+    </fieldset>
+  </div>
+</form>
+{% endmacro %}
+
+{% macro urutan(r) %}{% if r %}urutan {{ r }}{% else %}tidak ditemukan{% endif %}{% endmacro %}
+
+{% macro alasan(kata) %}
+{% set ada = kata|selectattr('ada')|map(attribute='kata')|join(', ') %}{% set tidak = kata|rejectattr('ada')|map(attribute='kata')|join(', ') %}
+<p class="alasan">{% if ada %}<span class="cocok">Kata cocok: {{ ada }}</span>{% elif kata %}<span class="cocok">Tidak ada kata yang sama, muncul karena kemiripan vektor</span>{% endif %}{% if ada and tidak %}<span>Tidak ada di artikel: {{ tidak }}</span>{% endif %}</p>
+{% endmacro %}
+
+{% macro deret(kunci, nama, ket) %}
+<div class="deret" data-deret="{{ kunci }}"><div class="deret-nama"><b>{{ nama }}</b><span>{{ ket }}</span></div><div class="kursi-kursi"></div><p class="deret-posisi"></p></div>
+{% endmacro %}
+
+{% block isi %}
+{% if not query %}
+<section class="dinding ruang" aria-labelledby="judul">
+  <div class="lebar ruang-isi">
+    <div class="ruang-kiri">
+      <h1 id="judul">Cari artikel kesehatan</h1>
+      {{ formulir() }}
+    </div>
+    <div class="jendela">
+      <p class="balon" id="balon" aria-live="polite">Ada {{ jumlah_artikel }} artikel kesehatan di sini.</p>
+      {{ gambar.petugas() }}
+    </div>
+  </div>
+  <div class="meja" aria-hidden="true"></div>
+</section>
+
+<section class="lantai antre" aria-labelledby="judul-antre">
+  <div class="lebar">
+    <h2 id="judul-antre">Contoh pertanyaan</h2>
+    <ul class="bangku">
+      {% set rupa = [('kerudung', '#FF8A3D', '#D79A6B', 'cemas', False), ('pendek', '#F7F3E8', '#A96F48', 'miring', False), ('ikal', '#F6E7C8', '#C98A5E', 'cemas', False), ('panjang', '#FFFFFF', '#E0A980', 'senyum', True), ('uban', '#DDEFE4', '#C98A5E', 'datar', False)] %}
+      {% for teks in ruang_tunggu %}{% set r = rupa[loop.index0] %}
+      <li><a href="{{ url_for('search_page', q=teks, metode='banding') }}"><span class="ucapan">{{ teks }}</span>{{ gambar.pasien(r[0], r[1], r[2], r[3], hamil=r[4]) }}</a></li>
+      {% endfor %}
+      <li class="pojok">{{ gambar.tanaman() }}</li>
+    </ul>
+  </div>
+</section>
+
+<section class="krem petunjuk" aria-labelledby="judul-petunjuk">
+  <div class="lebar petunjuk-isi">
+    <div class="petunjuk-teks">
+      <h2 id="judul-petunjuk">Metode untuk tiap jenis pertanyaan</h2>
+      <p>Angka di papan adalah MAP dari uji 22 pertanyaan. Nilai 1 berarti semua artikel relevan ada di urutan teratas.</p>
+      <p>Selisih antar metode belum signifikan.</p>
+      <a class="tautan" href="{{ url_for('evaluation_page') }}">Lihat evaluasi</a>
+    </div>
+    <div class="tiang">
+      {% for tipe, judul, saran, contoh, cara in [
+        ('pendek-spesifik', 'Istilah pendek', 'Ketiga metode hampir setara.', 'hernia', 'hybrid'),
+        ('umum', 'Topik umum', 'BM25 dan Hybrid sedikit lebih tinggi.', 'penyakit hati', 'hybrid'),
+        ('pertanyaan', 'Bahasa sehari-hari', 'Semantic dan Hybrid lebih tinggi dari BM25.', 'anak terlalu gemuk apa bahayanya', 'banding')] %}
+      {% set nilai = kelompok[tipe].nilai %}
+      <a class="papan-arah" href="{{ url_for('search_page', q=contoh, metode=cara) }}">
+        <strong>{{ judul }}</strong><span>{{ saran }}</span>
+        <span class="papan-angka"><span>BM25 <b>{{ nilai['BM25'].MAP|koma }}</b></span><span>Semantic <b>{{ nilai['Semantic'].MAP|koma }}</b></span><span>Hybrid <b>{{ nilai['Hybrid'].MAP|koma }}</b></span></span>
+        <span class="papan-coba">Coba: {{ contoh }}</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% else %}
+{% set pertama = outputs.values()|list|first %}
+<section class="dinding hasil-atas" aria-labelledby="judul">
+  <div class="lebar hasil-kepala">
+    <div class="hasil-petugas">{{ gambar.petugas() }}</div>
+    <div>
+      <h1 id="judul">"{{ query }}"</h1>
+      <p class="hasil-catatan" id="balon" aria-live="polite">{% if not pertama.query_terms and pertama.results %}Kata ini tidak ada di koleksi. Hasil di bawah adalah artikel terdekat menurut model dan bisa saja tidak berhubungan.{% elif pertama.unknown_terms %}Kata yang tidak ada di koleksi: {{ pertama.unknown_terms|join(', ') }}.{% elif pertama.results %}{{ pertama.results|length }} hasil teratas{{ ' tiap metode' if outputs|length > 1 else ', metode ' ~ label_metode[outputs.keys()|list|first] }}.{% else %}Tidak ada hasil.{% endif %}</p>
+      <p class="saran" id="saran">{% if saran %}Mungkin maksud Anda: <a class="tautan" href="{{ url_for('search_page', q=saran, metode=metode, k=k) }}">{{ saran }}</a>{% endif %}</p>
+      <p class="data-kecil" id="durasi">Waktu pencarian {% if durasi < 0.001 %}kurang dari 0,001{% else %}{{ durasi|koma(3) }}{% endif %} detik</p>
+    </div>
+    {{ formulir() }}
+  </div>
+  <div class="meja" aria-hidden="true"></div>
+</section>
+
+{% if model_hilang %}
+<section class="krem"><div class="lebar"><div class="kabar" role="alert"><h2>Model tidak bisa dimuat</h2><p>Semantic dan Hybrid butuh model {{ nama_model }}. Sambungkan internet, lalu jalankan ulang <code>python web.py</code>. Hasil di bawah memakai BM25.</p></div></div></section>
+{% endif %}
+
+{% if outputs|length > 1 %}
+<section class="lantai" aria-labelledby="judul-banding">
+  <div class="lebar">
+    <h2 id="judul-banding">Posisi artikel di tiap metode</h2>
+    <p class="keterangan">Pilih artikel di daftar bawah. Artikel di luar 10 besar digambarkan berdiri.</p>
+    <p class="terpilih">Artikel: <b id="artikel-terpilih"></b></p>
+    {{ deret('bm25', 'BM25', 'kecocokan kata') }}{{ deret('semantic', 'Semantic', 'kemiripan vektor') }}{{ deret('hybrid', 'Hybrid', 'gabungan BM25 dan Semantic') }}
+  </div>
+</section>
+<section class="krem">
+  <div class="lebar kolom-tiga">
+    {% for kunci, keluaran in outputs.items() %}
+    <div><h2>{{ label_metode[kunci] }}</h2>
+      {% if keluaran.results %}<ol class="daftar-pilih">
+        {% for r in keluaran.results %}<li><button type="button" data-artikel='{{ {"judul": r.title, "ranks": r.ranks}|tojson }}' data-id="{{ r.doc_id }}" aria-pressed="false"><b>{{ r.rank }}</b><span>{{ r.title }}<small>{{ nama_skor[kunci] }} {{ r.score|koma(4) }}</small></span></button><a href="{{ r.url }}" target="_blank" rel="noopener" aria-label="Buka {{ r.title }} di Wikipedia">Buka</a></li>{% endfor %}
+      </ol>{% else %}<p>Tidak ada artikel yang memuat kata ini.</p>{% endif %}
+    </div>
+    {% endfor %}
+    <p class="kaki-daftar">Skala skor tiap metode berbeda, jadi bandingkan urutannya.</p>
+  </div>
+</section>
+
+{% else %}
+{% set kunci = outputs.keys()|list|first %}
+<section class="krem hasil" aria-label="Hasil {{ label_metode[kunci] }}">
+  <div class="lebar">
+    {% if pertama.results %}
+    {% set r = pertama.results[0] %}
+    <article class="dipanggil">
+      <div class="layar"><span>Hasil pertama</span><b>001</b></div>
+      <div><h2><a href="{{ r.url }}" target="_blank" rel="noopener">{{ r.title }}</a></h2>
+        <p>{{ r.snippet|sorot(pertama.query_terms) }}</p>
+        {{ alasan(r.words) }}
+        <p class="data-kecil">{{ r.category }}, {{ nama_skor[kunci] }} {{ r.score|koma(4) }}{% if kunci == 'hybrid' %}. BM25: {{ urutan(r.ranks.bm25) }}. Semantic: {{ urutan(r.ranks.semantic) }}{% endif %}.</p></div>
+    </article>
+    <ol class="berikutnya" start="2">
+      {% for r in pertama.results[1:] %}
+      <li><b class="nomor">{{ r.rank }}</b><div><h3><a href="{{ r.url }}" target="_blank" rel="noopener">{{ r.title }}</a></h3>
+        <p>{{ r.snippet|sorot(pertama.query_terms) }}</p>
+        {{ alasan(r.words) }}
+        <p class="data-kecil">{{ r.category }}, {{ nama_skor[kunci] }} {{ r.score|koma(4) }}{% if kunci == 'hybrid' %}. BM25: {{ urutan(r.ranks.bm25) }}. Semantic: {{ urutan(r.ranks.semantic) }}{% endif %}.</p></div></li>
+      {% endfor %}
+    </ol>
+    <p class="kaki-daftar">{% if kunci == 'bm25' %}Kutipan diambil dari kalimat yang paling banyak memuat kata pertanyaan.{% else %}Kutipan diambil dari kalimat yang paling mirip menurut model. Semantic dan Hybrid selalu menampilkan hasil, termasuk saat tidak ada artikel yang cocok.{% endif %} <a class="tautan" href="{{ url_for('search_page', q=query, metode='banding', k=k) }}">Bandingkan ketiga metode</a></p>
+    {% else %}
+    <div class="kabar"><h2>Tidak ada artikel yang memuat kata ini</h2><p>Periksa ejaannya atau pakai Semantic.</p><a class="tombol" href="{{ url_for('search_page', q=query, metode='semantic', k=k) }}">Cari dengan Semantic</a></div>
+    {% endif %}
+  </div>
+</section>
+{% endif %}
+{% endif %}
+{% endblock %}
+{% block skrip %}<script src="{{ url_for('static', filename='kursi.js') }}"></script><script src="{{ url_for('static', filename='cari.js') }}"></script>{% endblock %}

@@ -1,0 +1,55 @@
+query_id,doc_id,title,alasan
+Q1,D44,Demam berdarah dengue,Artikel utama DBD termasuk gejalanya
+Q2,D3,Kencing nanah,Gonore adalah IMS
+Q2,D13,Herpes genital,Herpes kelamin adalah IMS
+Q2,D19,Infeksi klamidia,Klamidia adalah IMS
+Q2,D28,Perilaku seksual berisiko,Perilaku yang meningkatkan risiko IMS
+Q2,D29,Trichomonas vaginalis,Penyebab trikomoniasis; menular lewat hubungan vagina (tidak memuat kata 'seksual')
+Q2,D32,AIDS,HIV terutama ditularkan lewat hubungan seksual; dibahas panjang
+Q2,D41,Sifilis,Sifilis adalah IMS
+Q2,D68,Bugchasing,Perilaku sengaja tertular HIV lewat hubungan seksual
+Q3,D1,Isolasi (medis),Isolasi sebagai tindakan mencegah penularan
+Q3,D10,Karantina,Karantina sebagai intervensi mencegah penularan
+Q3,D14,Penularan penyakit,Cara transmisi dan pemanfaatannya untuk mencegah penularan
+Q3,D25,Meratakan kurva,Strategi kesehatan masyarakat menekan penyebaran wabah
+Q3,D30,Penyakit yang dapat dicegah oleh vaksin,Vaksinasi sebagai pencegahan penyakit menular
+Q4,D84,Gangguan kecemasan menyeluruh,Salah satu gangguan kecemasan
+Q4,D78,Gangguan kecemasan terhadap penyakit,Salah satu gangguan kecemasan
+Q4,D72,Gangguan stres pascatrauma,Didefinisikan di artikel sebagai gangguan kecemasan parah
+Q4,D65,Terapi pemaparan,Terapi untuk mengobati gangguan kecemasan
+Q5,D62,Parafilia,Artikel utama parafilia
+Q5,D56,Daftar parafilia,Daftar bentuk parafilia
+Q5,D69,Gangguan fetisistik,Bentuk parafilia
+Q5,D75,Fetisisme kaki,Bentuk parafilia
+Q5,D73,Salirofilia,Bentuk parafilia
+Q5,D74,Koprofilia,Bentuk parafilia
+Q5,D61,Main makanan,Bentuk fetisisme seksual (parafilia)
+Q5,D52,Formikofilia,Bentuk zoofilia (parafilia)
+Q5,D86,Urolagnia,Bentuk parafilia
+Q5,D90,Frotteurisme,Penyimpangan seksual/parafilia (tidak memuat kata 'parafilia')
+Q6,D100,Marasmus,Bentuk kekurangan gizi berat pada balita
+Q6,D120,Busung lapar,Akibat marasmus/kwashiorkor (kekurangan protein)
+Q6,D93,Defisiensi mikronutrien,Kekurangan mikronutrien pada anak; stunting
+Q6,D170,Malabsorpsi,Menyebabkan kekurangan gizi pada anak
+Q7,D122,Indeks glikemik,Artikel utama indeks glikemik
+Q7,D108,Muatan glikemik,Ukuran turunan dari indeks glikemik
+Q8,D8,Hepatitis B,Penyakit hati
+Q8,D158,Hepatitis C,Penyakit hati
+Q8,D149,Hepatitis E,Penyakit hati
+Q8,D152,Hepatitis,Peradangan hati
+Q8,D147,Sirosis,Penyakit hati
+Q8,D178,Perlemakan hati,Penyakit hati
+Q9,D162,Hernia,Artikel utama hernia
+Q9,D172,Hernia inguinalis,Jenis hernia
+Q9,D173,Hernia femoralis,Jenis hernia
+Q9,D174,Hernia ventralis,Jenis hernia
+Q9,D136,Hernia diapharagmatika,Jenis hernia
+Q9,D161,Bodong,Hernia umbilikalis
+Q10,D218,Penyakit Parkinson,Artikel utama; membahas obat-obat Parkinson
+Q10,D182,Prosiklidina,Obat untuk penyakit Parkinson dan parkinsonisme
+Q10,D195,Benzatropin,Obat untuk parkinsonisme dan penyakit Parkinson
+Q11,D186,Epilepsi,Artikel utama epilepsi
+Q11,D184,Epilepsi pascatrauma,Jenis epilepsi
+Q11,D200,Epilepsi fotosensitif,Jenis epilepsi
+Q12,D198,Strok,Artikel utama strok
+Q12,D212,Serangan iskemik sementara,Strok ringan (TIA)

@@ -1,0 +1,23 @@
+query_id,query,tipe,subtopik,kebutuhan_informasi
+Q1,gejala demam berdarah,umum,Penyakit menular,Gejala penyakit demam berdarah dengue
+Q2,infeksi menular seksual,umum,Penyakit menular,Penyakit yang terutama ditularkan melalui hubungan seksual atau perilaku penularannya
+Q3,pencegahan penularan penyakit menular,umum,Penyakit menular,"Upaya umum mencegah atau mengendalikan penularan penyakit menular (bukan pencegahan satu penyakit tertentu)"
+Q4,gangguan kecemasan,umum,Gangguan mental,"Jenis, gejala, atau terapi gangguan kecemasan"
+Q5,parafilia,pendek-spesifik,Gangguan mental,Konsep parafilia atau salah satu bentuk parafilia
+Q6,kekurangan gizi pada anak,umum,Nutrisi,Masalah kekurangan gizi (malnutrisi) yang dialami anak
+Q7,indeks glikemik,pendek-spesifik,Nutrisi,Konsep indeks glikemik dan ukuran turunannya
+Q8,penyakit hati,umum,Penyakit pencernaan,Penyakit pada organ hati (liver)
+Q9,hernia,pendek-spesifik,Penyakit pencernaan,Hernia atau salah satu jenis hernia
+Q10,obat untuk penyakit Parkinson,umum,Penyakit saraf,Obat yang dipakai untuk mengobati penyakit Parkinson atau parkinsonisme
+Q11,epilepsi,pendek-spesifik,Penyakit saraf,Epilepsi atau salah satu jenis epilepsi
+Q12,stroke,pendek-spesifik,Penyakit saraf,Penyakit strok (termasuk strok ringan)
+Q13,kenapa perut mulas dan sering buang air besar cair,pertanyaan,Penyakit pencernaan,Penyakit yang gejala utamanya buang air besar cair atau diare
+Q14,wajah tiba-tiba lumpuh sebelah,pertanyaan,Penyakit saraf,Penyakit yang menyebabkan kelumpuhan atau kelemahan pada satu sisi wajah
+Q15,orang tua mulai pikun dan lupa nama anggota keluarganya,pertanyaan,Penyakit saraf,Penyakit atau kondisi pada lansia yang menyebabkan demensia atau penurunan daya ingat
+Q16,merasa sedih terus-menerus dan kehilangan minat melakukan apa pun,pertanyaan,Gangguan mental,Gangguan depresi atau gejala hilangnya minat dan kesenangan
+Q17,luka lepuh di bibir yang menular lewat ciuman,pertanyaan,Penyakit menular,Infeksi yang menimbulkan lepuh di bibir atau mulut dan menular lewat kontak langsung
+Q18,anak terlalu gemuk apa bahayanya,pertanyaan,Nutrisi,Obesitas pada anak serta penyebab atau dampaknya
+Q19,kenapa dada terasa panas seperti terbakar setelah makan,pertanyaan,Penyakit pencernaan,Kondisi pencernaan yang menimbulkan rasa terbakar di dada atau ulu hati akibat asam lambung
+Q20,terus terbayang kejadian mengerikan di masa lalu,pertanyaan,Gangguan mental,Gangguan akibat peristiwa traumatis beserta gejala atau terapinya
+Q21,penyakit apa yang menular lewat makanan dan air kotor,pertanyaan,Penyakit menular,Penyakit yang penularannya terutama melalui makanan atau minuman yang tercemar
+Q22,ibu hamil sebaiknya makan apa,pertanyaan,Nutrisi,Kebutuhan gizi atau pola makan yang dianjurkan selama kehamilan

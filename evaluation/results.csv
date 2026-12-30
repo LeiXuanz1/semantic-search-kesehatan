@@ -1,0 +1,89 @@
+query_id,query,tipe,jumlah_relevan,metode,P@5,R@5,RR,AP
+Q1,gejala demam berdarah,umum,1,TF-IDF + cosine,0.0,0.0,0.0769,0.0769
+Q1,gejala demam berdarah,umum,1,BM25,0.2,1.0,1.0,1.0
+Q1,gejala demam berdarah,umum,1,Semantic,0.2,1.0,1.0,1.0
+Q1,gejala demam berdarah,umum,1,Hybrid,0.2,1.0,1.0,1.0
+Q2,infeksi menular seksual,umum,9,TF-IDF + cosine,0.8,0.4444,1.0,0.6033
+Q2,infeksi menular seksual,umum,9,BM25,0.8,0.4444,1.0,0.8039
+Q2,infeksi menular seksual,umum,9,Semantic,0.6,0.3333,1.0,0.7231
+Q2,infeksi menular seksual,umum,9,Hybrid,1.0,0.5556,1.0,0.8271
+Q3,pencegahan penularan penyakit menular,umum,5,TF-IDF + cosine,0.0,0.0,0.1667,0.195
+Q3,pencegahan penularan penyakit menular,umum,5,BM25,0.4,0.4,1.0,0.4199
+Q3,pencegahan penularan penyakit menular,umum,5,Semantic,0.4,0.4,1.0,0.4927
+Q3,pencegahan penularan penyakit menular,umum,5,Hybrid,0.4,0.4,1.0,0.5627
+Q4,gangguan kecemasan,umum,4,TF-IDF + cosine,0.4,0.5,1.0,0.7679
+Q4,gangguan kecemasan,umum,4,BM25,0.8,1.0,1.0,1.0
+Q4,gangguan kecemasan,umum,4,Semantic,0.6,0.75,1.0,0.7845
+Q4,gangguan kecemasan,umum,4,Hybrid,0.6,0.75,1.0,0.8929
+Q5,parafilia,pendek-spesifik,10,TF-IDF + cosine,1.0,0.5,1.0,0.8
+Q5,parafilia,pendek-spesifik,10,BM25,1.0,0.5,1.0,0.8
+Q5,parafilia,pendek-spesifik,10,Semantic,1.0,0.5,1.0,0.7685
+Q5,parafilia,pendek-spesifik,10,Hybrid,1.0,0.5,1.0,0.8909
+Q6,kekurangan gizi pada anak,umum,5,TF-IDF + cosine,0.8,0.8,0.5,0.6862
+Q6,kekurangan gizi pada anak,umum,5,BM25,0.8,0.8,1.0,0.9267
+Q6,kekurangan gizi pada anak,umum,5,Semantic,0.4,0.4,1.0,0.5876
+Q6,kekurangan gizi pada anak,umum,5,Hybrid,0.8,0.8,1.0,0.7544
+Q7,indeks glikemik,pendek-spesifik,2,TF-IDF + cosine,0.4,1.0,1.0,1.0
+Q7,indeks glikemik,pendek-spesifik,2,BM25,0.4,1.0,1.0,1.0
+Q7,indeks glikemik,pendek-spesifik,2,Semantic,0.4,1.0,1.0,1.0
+Q7,indeks glikemik,pendek-spesifik,2,Hybrid,0.4,1.0,1.0,1.0
+Q8,penyakit hati,umum,6,TF-IDF + cosine,0.6,0.5,1.0,0.6121
+Q8,penyakit hati,umum,6,BM25,0.6,0.5,1.0,0.7045
+Q8,penyakit hati,umum,6,Semantic,0.8,0.6667,1.0,0.8
+Q8,penyakit hati,umum,6,Hybrid,0.8,0.6667,1.0,0.8
+Q9,hernia,pendek-spesifik,6,TF-IDF + cosine,1.0,0.8333,1.0,1.0
+Q9,hernia,pendek-spesifik,6,BM25,1.0,0.8333,1.0,1.0
+Q9,hernia,pendek-spesifik,6,Semantic,1.0,0.8333,1.0,1.0
+Q9,hernia,pendek-spesifik,6,Hybrid,1.0,0.8333,1.0,1.0
+Q10,obat untuk penyakit Parkinson,umum,3,TF-IDF + cosine,0.6,1.0,0.5,0.5333
+Q10,obat untuk penyakit Parkinson,umum,3,BM25,0.6,1.0,1.0,0.9167
+Q10,obat untuk penyakit Parkinson,umum,3,Semantic,0.6,1.0,1.0,1.0
+Q10,obat untuk penyakit Parkinson,umum,3,Hybrid,0.6,1.0,1.0,1.0
+Q11,epilepsi,pendek-spesifik,3,TF-IDF + cosine,0.4,0.6667,1.0,0.8333
+Q11,epilepsi,pendek-spesifik,3,BM25,0.6,1.0,1.0,1.0
+Q11,epilepsi,pendek-spesifik,3,Semantic,0.6,1.0,1.0,1.0
+Q11,epilepsi,pendek-spesifik,3,Hybrid,0.6,1.0,1.0,1.0
+Q12,stroke,pendek-spesifik,2,TF-IDF + cosine,0.2,0.5,1.0,0.6111
+Q12,stroke,pendek-spesifik,2,BM25,0.4,1.0,1.0,0.8333
+Q12,stroke,pendek-spesifik,2,Semantic,0.4,1.0,1.0,1.0
+Q12,stroke,pendek-spesifik,2,Hybrid,0.4,1.0,1.0,1.0
+Q13,kenapa perut mulas dan sering buang air besar cair,pertanyaan,6,TF-IDF + cosine,0.4,0.3333,1.0,0.34
+Q13,kenapa perut mulas dan sering buang air besar cair,pertanyaan,6,BM25,0.6,0.5,1.0,0.4983
+Q13,kenapa perut mulas dan sering buang air besar cair,pertanyaan,6,Semantic,0.4,0.3333,1.0,0.4658
+Q13,kenapa perut mulas dan sering buang air besar cair,pertanyaan,6,Hybrid,0.4,0.3333,1.0,0.4357
+Q14,wajah tiba-tiba lumpuh sebelah,pertanyaan,3,TF-IDF + cosine,0.6,1.0,1.0,1.0
+Q14,wajah tiba-tiba lumpuh sebelah,pertanyaan,3,BM25,0.6,1.0,1.0,1.0
+Q14,wajah tiba-tiba lumpuh sebelah,pertanyaan,3,Semantic,0.0,0.0,0.1667,0.1561
+Q14,wajah tiba-tiba lumpuh sebelah,pertanyaan,3,Hybrid,0.4,0.6667,1.0,0.6222
+Q15,orang tua mulai pikun dan lupa nama anggota keluarganya,pertanyaan,1,TF-IDF + cosine,0.2,1.0,1.0,1.0
+Q15,orang tua mulai pikun dan lupa nama anggota keluarganya,pertanyaan,1,BM25,0.2,1.0,1.0,1.0
+Q15,orang tua mulai pikun dan lupa nama anggota keluarganya,pertanyaan,1,Semantic,0.2,1.0,1.0,1.0
+Q15,orang tua mulai pikun dan lupa nama anggota keluarganya,pertanyaan,1,Hybrid,0.2,1.0,1.0,1.0
+Q16,merasa sedih terus-menerus dan kehilangan minat melakukan apa pun,pertanyaan,3,TF-IDF + cosine,0.6,1.0,1.0,0.8667
+Q16,merasa sedih terus-menerus dan kehilangan minat melakukan apa pun,pertanyaan,3,BM25,0.2,0.3333,0.5,0.35
+Q16,merasa sedih terus-menerus dan kehilangan minat melakukan apa pun,pertanyaan,3,Semantic,0.6,1.0,1.0,1.0
+Q16,merasa sedih terus-menerus dan kehilangan minat melakukan apa pun,pertanyaan,3,Hybrid,0.6,1.0,1.0,1.0
+Q17,luka lepuh di bibir yang menular lewat ciuman,pertanyaan,2,TF-IDF + cosine,0.4,1.0,1.0,1.0
+Q17,luka lepuh di bibir yang menular lewat ciuman,pertanyaan,2,BM25,0.2,0.5,1.0,0.6
+Q17,luka lepuh di bibir yang menular lewat ciuman,pertanyaan,2,Semantic,0.2,0.5,1.0,0.5909
+Q17,luka lepuh di bibir yang menular lewat ciuman,pertanyaan,2,Hybrid,0.2,0.5,1.0,0.6429
+Q18,anak terlalu gemuk apa bahayanya,pertanyaan,1,TF-IDF + cosine,0.0,0.0,0.0357,0.0357
+Q18,anak terlalu gemuk apa bahayanya,pertanyaan,1,BM25,0.0,0.0,0.0769,0.0769
+Q18,anak terlalu gemuk apa bahayanya,pertanyaan,1,Semantic,0.2,1.0,1.0,1.0
+Q18,anak terlalu gemuk apa bahayanya,pertanyaan,1,Hybrid,0.2,1.0,0.3333,0.3333
+Q19,kenapa dada terasa panas seperti terbakar setelah makan,pertanyaan,2,TF-IDF + cosine,0.2,0.5,1.0,0.6111
+Q19,kenapa dada terasa panas seperti terbakar setelah makan,pertanyaan,2,BM25,0.2,0.5,1.0,0.6
+Q19,kenapa dada terasa panas seperti terbakar setelah makan,pertanyaan,2,Semantic,0.4,1.0,1.0,0.7
+Q19,kenapa dada terasa panas seperti terbakar setelah makan,pertanyaan,2,Hybrid,0.2,0.5,1.0,0.6429
+Q20,terus terbayang kejadian mengerikan di masa lalu,pertanyaan,3,TF-IDF + cosine,0.4,0.6667,0.5,0.4444
+Q20,terus terbayang kejadian mengerikan di masa lalu,pertanyaan,3,BM25,0.4,0.6667,0.5,0.5556
+Q20,terus terbayang kejadian mengerikan di masa lalu,pertanyaan,3,Semantic,0.4,0.6667,1.0,0.6852
+Q20,terus terbayang kejadian mengerikan di masa lalu,pertanyaan,3,Hybrid,0.4,0.6667,1.0,0.7381
+Q21,penyakit apa yang menular lewat makanan dan air kotor,pertanyaan,8,TF-IDF + cosine,0.2,0.125,0.3333,0.3517
+Q21,penyakit apa yang menular lewat makanan dan air kotor,pertanyaan,8,BM25,0.6,0.375,1.0,0.4401
+Q21,penyakit apa yang menular lewat makanan dan air kotor,pertanyaan,8,Semantic,0.6,0.375,1.0,0.4921
+Q21,penyakit apa yang menular lewat makanan dan air kotor,pertanyaan,8,Hybrid,0.6,0.375,1.0,0.5992
+Q22,ibu hamil sebaiknya makan apa,pertanyaan,2,TF-IDF + cosine,0.2,0.5,0.2,0.2111
+Q22,ibu hamil sebaiknya makan apa,pertanyaan,2,BM25,0.4,1.0,1.0,0.75
+Q22,ibu hamil sebaiknya makan apa,pertanyaan,2,Semantic,0.2,0.5,1.0,0.6667
+Q22,ibu hamil sebaiknya makan apa,pertanyaan,2,Hybrid,0.4,1.0,1.0,1.0
